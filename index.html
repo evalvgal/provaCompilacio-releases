@@ -10,6 +10,8 @@
       --primary-dark: #1d4ed8;
       --secondary: #0f172a;
       --accent: #10b981;
+      --manual: #0f766e;
+      --manual-dark: #115e59;
       --bg: #f8fafc;
       --card: #ffffff;
       --text: #1e293b;
@@ -159,6 +161,16 @@
 
     .btn-mac-intel:hover {
       background: #475569;
+    }
+
+    .btn-manual {
+      background: var(--manual);
+      color: #ffffff;
+    }
+
+    .btn-manual:hover {
+      background: var(--manual-dark);
+      box-shadow: 0 6px 16px rgba(15, 118, 110, 0.25);
     }
 
     .sub-links {
@@ -388,11 +400,14 @@
       <span>💻 macOS — Intel</span>
       <small id="sub-mac-intel">Processadors Intel (.zip)</small>
     </a>
+    <a href="https://raw.githubusercontent.com/evalvgal/provaCompilacio-releases/main/Manual/iaDaina-v1.1.0-Alpha.2.pdf" download="iaDaina-v1.1.0-Alpha.2.pdf" class="btn btn-manual">
+      <span>📘 Descarrega el Manual de l'aplicació</span>
+      <small>Document PDF (.pdf)</small>
+    </a>
   </div>
 
   <div class="sub-links">
     No cal instal·lar Python ni llibreries ·
-    <a href="Manual/iaDaina-v1.1.0-Alpha.2.pdf" download="iaDaina-v1.1.0-Alpha.2.pdf">Descarregar manual (PDF)</a> ·
     <a href="https://github.com/evalvgal/provaCompilacio-releases/releases" target="_blank" rel="noopener">Veure totes les versions</a> ·
     <a href="https://github.com/evalvgal/provaCompilacio" target="_blank" rel="noopener">Repositori de codi font</a>
   </div>
