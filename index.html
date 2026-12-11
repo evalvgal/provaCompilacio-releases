@@ -14,33 +14,47 @@
   <p>Aplicació educativa interactiva per al reforç i l'aprenentatge pas a pas des d'Educació Infantil fins a Batxillerat. Sense instal·lacions complexes ni connexió a internet.</p>
 </header>
 
-<section class="download-box">
+<section class="download-box tabs-container">
   <div class="version-pill">
     <span class="dot"></span>
     <span id="version-label">Carregant última versió disponible...</span>
   </div>
 
-  <div class="btn-group">
-    <a id="btn-windows" href="https://github.com/evalvgal/provaCompilacio-releases/releases/latest" class="btn btn-win">
-      <span>🪟 Descarrega per a Windows</span>
-      <small id="sub-win">Executable (.exe)</small>
-    </a>
-    <a id="btn-mac-arm" href="https://github.com/evalvgal/provaCompilacio-releases/releases/latest" class="btn btn-mac-arm">
-      <span>🍎 macOS — Apple Silicon</span>
-      <small id="sub-mac-arm">Xips M1, M2, M3, M4 (.zip)</small>
-    </a>
-    <a id="btn-mac-intel" href="https://github.com/evalvgal/provaCompilacio-releases/releases/latest" class="btn btn-mac-intel">
-      <span>💻 macOS — Intel</span>
-      <small id="sub-mac-intel">Processadors Intel (.zip)</small>
-    </a>
-    <a href="https://raw.githubusercontent.com/evalvgal/provaCompilacio-releases/main/Manual/iaDaina-v1.1.0-Alpha.2.pdf" download="iaDaina-v1.1.0-Alpha.2.pdf" class="btn btn-manual">
-      <span>📘 Descarrega el Manual de l'aplicació</span>
-      <small>Document PDF (.pdf)</small>
-    </a>
-    <a href="Manual/iaDaina-v1.1.0-Alpha.2.pdf" target="_blank" rel="noopener" class="btn btn-manual">
-      <span>👀 Veure el Manual d'iaDaina</span>
-      <small>Document PDF (.pdf)</small>
-    </a>
+  <nav class="tabs download-tabs" role="tablist">
+    <button class="tab-btn active" data-tab="tab-descarrega">⬇️ Descarrega provaCompilacio</button>
+    <button class="tab-btn" data-tab="tab-pdf">📘 PDF</button>
+  </nav>
+
+  <!-- PESTANYA DESCÀRREGA: EXECUTABLES -->
+  <div id="tab-descarrega" class="tab-panel active">
+    <div class="btn-group">
+      <a id="btn-windows" href="https://github.com/evalvgal/provaCompilacio-releases/releases/latest" class="btn btn-win">
+        <span>🪟 Descarrega per a Windows</span>
+        <small id="sub-win">Executable (.exe)</small>
+      </a>
+      <a id="btn-mac-arm" href="https://github.com/evalvgal/provaCompilacio-releases/releases/latest" class="btn btn-mac-arm">
+        <span>🍎 macOS — Apple Silicon</span>
+        <small id="sub-mac-arm">Xips M1, M2, M3, M4 (.zip)</small>
+      </a>
+      <a id="btn-mac-intel" href="https://github.com/evalvgal/provaCompilacio-releases/releases/latest" class="btn btn-mac-intel">
+        <span>💻 macOS — Intel</span>
+        <small id="sub-mac-intel">Processadors Intel (.zip)</small>
+      </a>
+    </div>
+  </div>
+
+  <!-- PESTANYA DESCÀRREGA: MANUAL PDF -->
+  <div id="tab-pdf" class="tab-panel">
+    <div class="btn-group">
+      <a href="https://raw.githubusercontent.com/evalvgal/provaCompilacio-releases/main/Manual/iaDaina-v1.1.0-Alpha.2.pdf" download="iaDaina-v1.1.0-Alpha.2.pdf" class="btn btn-manual">
+        <span>📘 Descarrega el Manual de l'aplicació</span>
+        <small>Document PDF (.pdf)</small>
+      </a>
+      <a href="Manual/iaDaina-v1.1.0-Alpha.2.pdf" target="_blank" rel="noopener" class="btn btn-manual">
+        <span>👀 Veure el Manual d'iaDaina</span>
+        <small>Document PDF (.pdf)</small>
+      </a>
+    </div>
   </div>
 
   <div class="sub-links">
@@ -50,7 +64,7 @@
   </div>
 </section>
 
-<main>
+<main class="tabs-container">
   <nav class="tabs" role="tablist">
     <button class="tab-btn active" data-tab="instal-lacio">🚀 Primera obertura</button>
     <button class="tab-btn" data-tab="continguts">📚 Manual per etapes</button>

@@ -1,10 +1,12 @@
-// Pestanyes de navegació
+// Pestanyes de navegació (suporta múltiples grups independents a la pàgina)
 document.querySelectorAll('.tab-btn').forEach(btn => {
   btn.addEventListener('click', () => {
-    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-    document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+    const container = btn.closest('.tabs-container') || document;
+    container.querySelectorAll(':scope > .tabs .tab-btn').forEach(b => b.classList.remove('active'));
+    container.querySelectorAll(':scope > .tab-panel').forEach(p => p.classList.remove('active'));
     btn.classList.add('active');
-    document.getElementById(btn.dataset.tab).classList.add('active');
+    const targetPanel = container.querySelector(`#${btn.dataset.tab}`);
+    if (targetPanel) targetPanel.classList.add('active');
   });
 });
 
