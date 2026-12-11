@@ -3,650 +3,152 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>iaDaina (Proves) — Portal Oficial de Descàrrega i Manual d'Usuari</title>
+  <title>iaDaina · Portal de descàrregues (Proves)</title>
   <style>
     :root {
-      --primary: #2563eb;
-      --primary-dark: #1d4ed8;
-      --secondary: #0f172a;
-      --accent: #10b981;
-      --bg: #f8fafc;
+      --bg: #f4f7fb;
       --card: #ffffff;
-      --text: #1e293b;
-      --muted: #64748b;
+      --text: #1b2430;
+      --muted: #5c6b7d;
+      --accent: #1d4ed8;
+      --accent-hover: #1e40af;
+      --manual-bg: #0f766e;
+      --manual-hover: #115e59;
       --border: #e2e8f0;
-      --infantil: #f59e0b;
-      --primaria: #10b981;
-      --eso: #3b82f6;
-      --batxillerat: #8b5cf6;
     }
 
     * {
       box-sizing: border-box;
-      margin: 0;
-      padding: 0;
     }
 
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: var(--bg);
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
       color: var(--text);
-      line-height: 1.6;
+      line-height: 1.5;
+      padding: 2rem 1rem;
     }
 
-    header {
-      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
-      color: #ffffff;
-      padding: 3.5rem 1.5rem 4rem;
-      text-align: center;
-    }
-
-    .badge-top {
-      display: inline-block;
-      background: rgba(255, 255, 255, 0.15);
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      padding: 0.35rem 0.9rem;
-      border-radius: 999px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      letter-spacing: 0.03em;
-      margin-bottom: 1rem;
-    }
-
-    header h1 {
-      font-size: 2.6rem;
-      font-weight: 800;
-      margin-bottom: 0.75rem;
-      letter-spacing: -0.02em;
-    }
-
-    header p {
-      max-width: 720px;
-      margin: 0 auto 2rem;
-      font-size: 1.15rem;
-      color: #cbd5e1;
-    }
-
-    .download-box {
-      max-width: 960px;
-      margin: -2.5rem auto 2.5rem;
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
       background: var(--card);
-      border-radius: 16px;
-      box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.1), 0 8px 10px -6px rgba(15, 23, 42, 0.05);
       border: 1px solid var(--border);
+      border-radius: 16px;
       padding: 2rem;
-      text-align: center;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
     }
 
-    .version-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      background: #eff6ff;
-      color: var(--primary-dark);
-      border: 1px solid #bfdbfe;
-      padding: 0.3rem 0.85rem;
-      border-radius: 999px;
-      font-size: 0.9rem;
-      font-weight: 600;
-      margin-bottom: 1.25rem;
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: 1.75rem;
     }
 
-    .dot {
-      width: 8px;
-      height: 8px;
-      background: var(--accent);
-      border-radius: 50%;
-    }
-
-    .btn-group {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 0.85rem;
-      margin-bottom: 1rem;
-    }
-
-    .btn {
-      display: inline-flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 0.2rem;
-      padding: 0.85rem 1.45rem;
-      border-radius: 10px;
-      font-size: 1rem;
-      font-weight: 700;
-      text-decoration: none;
-      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
-      cursor: pointer;
-      min-width: 240px;
-    }
-
-    .btn small {
-      font-size: 0.78rem;
-      font-weight: 500;
-      opacity: 0.85;
-    }
-
-    .btn:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 6px 16px rgba(37, 99, 235, 0.25);
-    }
-
-    .btn-win {
-      background: var(--primary);
-      color: #ffffff;
-    }
-
-    .btn-win:hover {
-      background: var(--primary-dark);
-    }
-
-    .btn-mac-arm {
-      background: #0f172a;
-      color: #ffffff;
-    }
-
-    .btn-mac-arm:hover {
-      background: #1e293b;
-    }
-
-    .btn-mac-intel {
-      background: #334155;
-      color: #ffffff;
-    }
-
-    .btn-mac-intel:hover {
-      background: #475569;
-    }
-
-    .sub-links {
-      font-size: 0.9rem;
+    p.subtitle {
+      margin: 0 0 1.75rem;
       color: var(--muted);
     }
 
-    .sub-links a {
-      color: var(--primary);
+    .btn-group {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .btn {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      padding: 1rem 1.25rem;
+      border-radius: 12px;
       text-decoration: none;
+      color: #ffffff;
+      background: var(--accent);
       font-weight: 600;
+      transition: background 0.15s ease, transform 0.1s ease;
+    }
+
+    .btn:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-manual {
+      background: var(--manual-bg);
+    }
+
+    .btn-manual:hover {
+      background: var(--manual-hover);
+    }
+
+    .btn small {
+      font-weight: 400;
+      opacity: 0.9;
+      font-size: 0.85rem;
+    }
+
+    .sub-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.92rem;
+    }
+
+    .sub-links a {
+      color: var(--accent);
+      text-decoration: none;
     }
 
     .sub-links a:hover {
       text-decoration: underline;
     }
-
-    main {
-      max-width: 1040px;
-      margin: 0 auto 4rem;
-      padding: 0 1.5rem;
-    }
-
-    .tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      border-bottom: 2px solid var(--border);
-      margin-bottom: 2rem;
-    }
-
-    .tab-btn {
-      background: transparent;
-      border: none;
-      padding: 0.85rem 1.35rem;
-      font-size: 1rem;
-      font-weight: 700;
-      color: var(--muted);
-      cursor: pointer;
-      border-bottom: 3px solid transparent;
-      margin-bottom: -2px;
-      transition: color 0.15s, border-color 0.15s;
-    }
-
-    .tab-btn:hover {
-      color: var(--text);
-    }
-
-    .tab-btn.active {
-      color: var(--primary);
-      border-bottom-color: var(--primary);
-    }
-
-    .tab-panel {
-      display: none;
-    }
-
-    .tab-panel.active {
-      display: block;
-    }
-
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 1.5rem;
-      margin-bottom: 2rem;
-    }
-
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.5rem;
-      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
-    }
-
-    .card h3 {
-      font-size: 1.2rem;
-      margin-bottom: 0.75rem;
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-
-    .card ol, .card ul {
-      padding-left: 1.25rem;
-    }
-
-    .card li {
-      margin-bottom: 0.55rem;
-    }
-
-    .stage-block {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-left: 5px solid var(--primary);
-      border-radius: 12px;
-      padding: 1.5rem;
-      margin-bottom: 1.5rem;
-    }
-
-    .stage-block.infantil { border-left-color: var(--infantil); }
-    .stage-block.primaria { border-left-color: var(--primaria); }
-    .stage-block.eso { border-left-color: var(--eso); }
-    .stage-block.batxillerat { border-left-color: var(--batxillerat); }
-
-    .stage-block h3 {
-      font-size: 1.3rem;
-      margin-bottom: 0.5rem;
-    }
-
-    .stage-desc {
-      color: var(--muted);
-      margin-bottom: 1rem;
-      font-size: 0.95rem;
-    }
-
-    .app-list {
-      list-style: none;
-      padding-left: 0;
-    }
-
-    .app-list li {
-      padding: 0.65rem 0;
-      border-top: 1px solid var(--border);
-    }
-
-    .app-list li:first-child {
-      border-top: none;
-    }
-
-    .search-box {
-      width: 100%;
-      padding: 0.75rem 1rem;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      font-size: 1rem;
-      margin-bottom: 1.25rem;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      background: var(--card);
-      border-radius: 10px;
-      overflow: hidden;
-      border: 1px solid var(--border);
-      margin-bottom: 1.75rem;
-    }
-
-    th, td {
-      padding: 0.8rem 1rem;
-      text-align: left;
-      border-bottom: 1px solid var(--border);
-    }
-
-    th {
-      background: #f1f5f9;
-      font-weight: 700;
-      font-size: 0.9rem;
-      text-transform: uppercase;
-      letter-spacing: 0.03em;
-      color: #475569;
-    }
-
-    kbd {
-      background: #f1f5f9;
-      border: 1px solid #cbd5e1;
-      border-radius: 5px;
-      padding: 0.15rem 0.45rem;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.88rem;
-      font-weight: 700;
-      color: #0f172a;
-      box-shadow: 0 1px 0 #cbd5e1;
-    }
-
-    .note {
-      background: #fefce8;
-      border: 1px solid #fde047;
-      color: #854d0e;
-      padding: 1rem 1.25rem;
-      border-radius: 10px;
-      font-size: 0.95rem;
-      margin-top: 1rem;
-    }
-
-    footer {
-      text-align: center;
-      padding: 2rem 1rem;
-      border-top: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-
-    footer a {
-      color: var(--primary);
-      text-decoration: none;
-      font-weight: 600;
-    }
   </style>
 </head>
 <body>
+  <main class="container">
+    <h1>iaDaina</h1>
+    <p class="subtitle">
+      Recurs educatiu interactiu (100% offline) · Repositori de proves <code>provaCompilacio-releases</code>
+    </p>
 
-<header>
-  <div class="badge-top">Entorn de Proves · 100% Offline</div>
-  <h1>🏫 iaDaina (provaCompilacio)</h1>
-  <p>Aplicació educativa interactiva per al reforç i l'aprenentatge pas a pas des d'Educació Infantil fins a Batxillerat. Sense instal·lacions complexes ni connexió a internet.</p>
-</header>
+    <div class="btn-group">
+      <a id="btn-windows" href="https://github.com/evalvgal/provaCompilacio-releases/releases/latest" class="btn">
+        <span>🪟 Descarrega per a Windows</span>
+        <small id="sub-win">Executable (.exe)</small>
+      </a>
 
-<section class="download-box">
-  <div class="version-pill">
-    <span class="dot"></span>
-    <span id="version-label">Carregant última versió disponible...</span>
-  </div>
+      <a id="btn-mac-arm" href="https://github.com/evalvgal/provaCompilacio-releases/releases/latest" class="btn">
+        <span>🍎 macOS — Apple Silicon</span>
+        <small id="sub-mac-arm">Xips M1, M2, M3, M4 (.zip)</small>
+      </a>
 
-  <div class="btn-group">
-    <a id="btn-windows" href="https://github.com/evalvgal/provaCompilacio-releases/releases/latest" class="btn btn-win">
-      <span>🪟 Descarrega per a Windows</span>
-      <small id="sub-win">Executable (.exe)</small>
-    </a>
-    <a id="btn-mac-arm" href="https://github.com/evalvgal/provaCompilacio-releases/releases/latest" class="btn btn-mac-arm">
-      <span>🍎 macOS — Apple Silicon</span>
-      <small id="sub-mac-arm">Xips M1, M2, M3, M4 (.zip)</small>
-    </a>
-    <a id="btn-mac-intel" href="https://github.com/evalvgal/provaCompilacio-releases/releases/latest" class="btn btn-mac-intel">
-      <span>💻 macOS — Intel</span>
-      <small id="sub-mac-intel">Processadors Intel (.zip)</small>
-    </a>
-  </div>
+      <a id="btn-mac-intel" href="https://github.com/evalvgal/provaCompilacio-releases/releases/latest" class="btn">
+        <span>💻 macOS — Intel</span>
+        <small id="sub-mac-intel">Processadors Intel (.zip)</small>
+      </a>
 
-  <div class="sub-links">
-    No cal instal·lar Python ni llibreries ·
-    <a href="https://github.com/evalvgal/provaCompilacio-releases/releases" target="_blank" rel="noopener">Veure totes les versions</a> ·
-    <a href="https://github.com/evalvgal/provaCompilacio" target="_blank" rel="noopener">Repositori de codi font</a>
-  </div>
-</section>
-
-<main>
-  <nav class="tabs" role="tablist">
-    <button class="tab-btn active" data-tab="instal-lacio">🚀 Primera obertura</button>
-    <button class="tab-btn" data-tab="continguts">📚 Manual per etapes</button>
-    <button class="tab-btn" data-tab="dreceres">⌨️ Dreceres de teclat</button>
-  </nav>
-
-  <!-- PESTANYA 1: PRIMERA OBERTURA -->
-  <section id="instal-lacio" class="tab-panel active">
-    <p style="margin-bottom: 1.5rem;">Com que <strong>iaDaina</strong> és una aplicació educativa independent (no publicada a les botigues oficials de Microsoft o Apple), la primera vegada que l'obriu el sistema operatiu us mostrarà un avís preventiu. Seguiu aquests passos senzills:</p>
-
-    <div class="grid-2">
-      <div class="card">
-        <h3>🪟 En ordinadors amb Windows</h3>
-        <ol>
-          <li>Feu doble clic sobre l'arxiu descarregat (<code>iaDaina(windows)-...exe</code>).</li>
-          <li>Si apareix la finestra blava de <strong>Windows SmartScreen</strong> (<em>"Windows va protegir el vostre PC"</em>):
-            <ul>
-              <li>Feu clic a <strong>Més informació</strong> (<em>More info</em>).</li>
-              <li>Premeu el botó <strong>Executa de totes maneres</strong> (<em>Run anyway</em>).</li>
-            </ul>
-          </li>
-          <li>L'aplicació s'obrirà directament sense necessitat d'instal·lació.</li>
-        </ol>
-      </div>
-
-      <div class="card">
-        <h3>🍎 En ordinadors Mac (macOS)</h3>
-        <ol>
-          <li>Trieu la versió segons el xip del vostre Mac (<em>menú Apple  &gt; Quant a aquest Mac</em>: <strong>Apple M1/M2/M3/M4</strong> o <strong>Intel</strong>).</li>
-          <li>Feu doble clic sobre el fitxer <code>.zip</code> descarregat per descomprimir-lo. Apareixerà l'aplicació <strong><code>iaDaina.app</code></strong>.</li>
-          <li><em>(Opcional)</em> Arrossegueu <code>iaDaina.app</code> a la vostra carpeta d'<strong>Aplicacions</strong> per tenir-la sempre a mà.</li>
-          <li>Feu <strong>clic dret</strong> (o <kbd>Control</kbd> + clic) sobre <code>iaDaina.app</code> i seleccioneu <strong>Obre</strong> (<em>Open</em>). Si macOS mostra un avís de seguretat, aneu a <strong>Configuració del Sistema &gt; Privadesa i seguretat</strong> i premeu <strong>Obre igualment</strong>.</li>
-        </ol>
-      </div>
+      <a
+        href="Manual/iaDaina-v1.1.0-Alpha.2.pdf"
+        download="iaDaina-v1.1.0-Alpha.2.pdf"
+        class="btn btn-manual"
+      >
+        <span>📘 Manual en PDF (v1.1.0-Alpha.2)</span>
+        <small>Guia pràctica docent · Descàrrega directa</small>
+      </a>
     </div>
 
-    <div class="card">
-      <h3>🔄 Com actualitzar l'aplicació?</h3>
-      <p>Cada vegada que es publiqui una millora o un nou bloc d'exercicis, els botons superiors d'aquesta pàgina enllaçaran automàticament a l'última versió. Només cal descarregar el nou fitxer i substituir l'anterior.</p>
+    <div class="sub-links">
+      <a href="Manual/iaDaina-v1.1.0-Alpha.2.pdf" target="_blank" rel="noopener">
+        Obrir el manual en una pestanya nova
+      </a>
+      <a href="https://github.com/evalvgal/provaCompilacio-releases/releases" target="_blank" rel="noopener">
+        Veure totes les releases
+      </a>
     </div>
-  </section>
-
-  <!-- PESTANYA 2: CONTINGUTS PER ETAPES -->
-  <section id="continguts" class="tab-panel">
-    <p style="margin-bottom: 1.5rem;">Totes les activitats estan dissenyades amb navegació per menús en cascada, resolució guiada pas a pas i generació il·limitada d'exercicis nous.</p>
-
-    <div class="stage-block infantil">
-      <h3>🧸 Educació Infantil</h3>
-      <p class="stage-desc">Activitats visuals i tàctils pensades per a la pissarra digital.</p>
-      <ul class="app-list">
-        <li><strong>Dibuix animat:</strong> Dibuix lliure amb animació procedimental intel·ligent. Classifica automàticament els traços (onades, personatges caminant, mans que saluden o figures geomètriques) i els dona vida amb partícules.</li>
-        <li><strong>Lectoescriptura:</strong> Pràctica de l'escriptura de nombres (0-9) i lletres (majúscules i minúscules). Primer mostra una animació del traç correcte i després l'infant el ressegueix amb el dit.</li>
-      </ul>
-    </div>
-
-    <div class="stage-block primaria">
-      <h3>🎒 Educació Primària</h3>
-      <p class="stage-desc">Menú en cascada dividit entre <strong>Llengua</strong> i <strong>Matemàtiques</strong>.</p>
-      <ul class="app-list">
-        <li><strong>Matemàtiques — Operacions amb nombres:</strong> Sumes i restes amb portades (nombres de 3 xifres), multiplicacions amb portades (1, 2 o 3 xifres) i divisions amb el mètode de la caixa (1, 2 o 3 xifres) amb explicació pas a pas i prova de la divisió.</li>
-        <li><strong>Matemàtiques — Operacions amb fraccions:</strong> Sumes i restes (mateix o diferent denominador amb càlcul de l'm.c.m.), multiplicacions i divisions en creu, totes amb reducció final mitjançant factors primers i M.C.D.</li>
-        <li><strong>Matemàtiques — Concepte UDC, Descomposició, m.c.m. i M.C.D.:</strong> Blocs de base 10 per a unitats, desenes i centenes; teoria i factorització en ratlla vertical pas a pas.</li>
-        <li><strong>Llengua — Accentuació i Diacrítics:</strong> Normes d'accentuació (agudes, planes i esdrúixoles) amb separació sil·làbica i mode joc; repàs dels 15 parells d'accents diacrítics amb exemples contextualitzats.</li>
-        <li><strong>Llengua — Diftongs, Hiats i Regla DUC:</strong> Teoria i exercicis de separació sil·làbica per a diftongs i hiats; regla mnemotècnica DUC per escriure nombres en lletres en català.</li>
-      </ul>
-    </div>
-
-    <div class="stage-block eso">
-      <h3>📐 Educació Secundària Obligatòria (ESO)</h3>
-      <p class="stage-desc">Reforç d'estructures gramaticals i àlgebra pas a pas.</p>
-      <ul class="app-list">
-        <li><strong>Llengua — Anàlisi sintàctica:</strong> Construcció pas a pas de l'arbre sintàctic descendent en català (categories morfològiques, determinants, complements, subjecte i predicat) amb nivells fàcil i difícil.</li>
-        <li><strong>Matemàtiques — Equacions:</strong> Resolució pas a pas d'equacions de 1r i 2n grau (amb recordatori visual de la fórmula).</li>
-        <li><strong>Matemàtiques — Polinomis:</strong> Sumes, restes, multiplicacions i divisions amb notació de superíndex i prova de la divisió.</li>
-        <li><strong>Matemàtiques — Sistemes d'equacions:</strong> Resolució amb 2 incògnites triant entre substitució, igualació o reducció amb fraccions verticals i panell explicatiu.</li>
-      </ul>
-    </div>
-
-    <div class="stage-block batxillerat">
-      <h3>🎓 Batxillerat</h3>
-      <p class="stage-desc">Càlcul diferencial i integral amb tres nivells de dificultat (fàcil, intermig i difícil).</p>
-      <ul class="app-list">
-        <li><strong>Matemàtiques — Derivades:</strong> Des de potències i polinomis fins a regla de la cadena, quocients i exponencials, amb superíndexs i fraccions verticals reals.</li>
-        <li><strong>Matemàtiques — Integrals:</strong> Resolució guiada pas a pas en tres nivells de dificultat i generació instantània de noves funcions.</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- PESTANYA 3: DRECERES DE TECLAT -->
-  <section id="dreceres" class="tab-panel">
-    <input type="text" id="shortcut-search" class="search-box" placeholder="🔍 Cerca una aplicació o tecla (ex: Sintaxi, F11, Fraccions, Intro)..." />
-
-    <h3 style="margin-bottom: 0.75rem;">Dreceres generals (tota l'aplicació)</h3>
-    <table class="shortcut-table">
-      <thead>
-        <tr>
-          <th style="width: 28%;">Tecla</th>
-          <th>Funció</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><kbd>F11</kbd></td>
-          <td>Alterna entre el mode de <strong>pantalla completa</strong> i el mode finestra. <em>(En alguns portàtils: <kbd>Fn</kbd> + <kbd>F11</kbd>)</em>.</td>
-        </tr>
-        <tr>
-          <td><kbd>Esc</kbd></td>
-          <td>Tanca completament l'aplicació des de qualsevol pantalla.</td>
-        </tr>
-      </tbody>
-    </table>
-
-    <h3 style="margin-bottom: 0.75rem;">Dreceres per aplicació</h3>
-    <table class="shortcut-table" id="apps-shortcut-table">
-      <thead>
-        <tr>
-          <th style="width: 20%;">Etapa</th>
-          <th style="width: 28%;">Aplicació</th>
-          <th style="width: 22%;">Tecla</th>
-          <th>Funció</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr><td>Infantil</td><td>Dibuix animat</td><td><kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Y</kbd></td><td>Desfà o refà l'últim traç.</td></tr>
-        <tr><td>Infantil</td><td>Lectoescriptura</td><td>Lletra / Número</td><td>Escriu l'element a resseguir.</td></tr>
-        <tr><td>Infantil</td><td>Lectoescriptura</td><td><kbd>Retrocés</kbd> / <kbd>Intro</kbd></td><td>Esborra o confirma l'element i inicia l'animació.</td></tr>
-
-        <tr><td>Primària</td><td>Diacrítics i Accentuació</td><td><kbd>←</kbd> / <kbd>→</kbd></td><td>Norma anterior / següent.</td></tr>
-        <tr><td>Primària</td><td>Diftongs i hiats</td><td>Text / <kbd>Retrocés</kbd></td><td>Escriu o esborra la separació en síl·labes.</td></tr>
-        <tr><td>Primària</td><td>Diftongs i hiats</td><td><kbd>Intro</kbd></td><td>Valida la resposta; un cop corregida, carrega un exercici nou.</td></tr>
-        <tr><td>Primària</td><td>Regla DUC</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd></td><td>Avança al pas següent.</td></tr>
-        <tr><td>Primària</td><td>Regla DUC</td><td><kbd>→</kbd> / <kbd>N</kbd></td><td>Genera un nombre nou.</td></tr>
-        <tr><td>Primària</td><td>Concepte UDC</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd></td><td>Avança al pas següent o al nombre nou.</td></tr>
-        <tr><td>Primària</td><td>Descomposició, MCM/MCD, Fraccions i Nombres</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd></td><td>Avança al pas següent de l'operació.</td></tr>
-        <tr><td>Primària</td><td>Descomposició, MCM/MCD, Fraccions i Nombres</td><td><kbd>N</kbd></td><td>Genera un exercici nou.</td></tr>
-
-        <tr><td>ESO</td><td>Sintaxi (menú)</td><td><kbd>1</kbd> / <kbd>2</kbd></td><td>Inicia el nivell fàcil / difícil.</td></tr>
-        <tr><td>ESO</td><td>Sintaxi (exercici)</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd> / <kbd>Retrocés</kbd></td><td>Pas següent / Frase nova / Torna al menú.</td></tr>
-        <tr><td>ESO</td><td>Equacions</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd></td><td>Pas següent / Equació nova.</td></tr>
-        <tr><td>ESO</td><td>Polinomis (menú)</td><td><kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd> / <kbd>4</kbd></td><td>Suma / Resta / Multiplicació / Divisió.</td></tr>
-        <tr><td>ESO</td><td>Polinomis (exercici)</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd> / <kbd>Retrocés</kbd></td><td>Pas següent / Exercici nou / Torna al menú.</td></tr>
-        <tr><td>ESO</td><td>Sistemes</td><td><kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd></td><td>Substitució / Igualació / Reducció.</td></tr>
-        <tr><td>ESO</td><td>Sistemes</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd></td><td>Pas següent / Sistema nou.</td></tr>
-
-        <tr><td>Batxillerat</td><td>Derivades i Integrals (menú)</td><td><kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd></td><td>Inicia el nivell fàcil / intermig / difícil.</td></tr>
-        <tr><td>Batxillerat</td><td>Derivades i Integrals (exercici)</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd> / <kbd>Retrocés</kbd></td><td>Pas següent / Exercici nou / Torna al menú.</td></tr>
-      </tbody>
-    </table>
-
-    <div class="note">
-      <strong>Nota:</strong> Allà on s'indica <kbd>Intro</kbd>, també funciona la tecla Intro del teclat numèric (excepte a Concepte UDC, Regla DUC, Sumes i Restes de nombres). A Integrals, al menú de nivells també es poden fer servir les xifres 1, 2 i 3 del teclat numèric.
-    </div>
-  </section>
-</main>
-
-<footer>
-  <p><strong>iaDaina (Entorn de Proves)</strong> — Desenvolupat per <a href="https://github.com/evalvgal" target="_blank" rel="noopener">evalvgal</a>.</p>
-  <p style="margin-top: 0.35rem;">Repositori de proves: <a href="https://github.com/evalvgal/provaCompilacio" target="_blank" rel="noopener">evalvgal/provaCompilacio</a>.</p>
-</footer>
-
-<script>
-  // Pestanyes de navegació
-  document.querySelectorAll('.tab-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
-      btn.classList.add('active');
-      document.getElementById(btn.dataset.tab).classList.add('active');
-    });
-  });
-
-  // Cercador de dreceres
-  const searchInput = document.getElementById('shortcut-search');
-  searchInput.addEventListener('input', () => {
-    const query = searchInput.value.toLowerCase().trim();
-    document.querySelectorAll('#apps-shortcut-table tbody tr').forEach(row => {
-      const text = row.textContent.toLowerCase();
-      row.style.display = text.includes(query) ? '' : 'none';
-    });
-  });
-
-  function applyReleaseAssets(releaseData) {
-    const versionLabel = document.getElementById('version-label');
-    const btnWin = document.getElementById('btn-windows');
-    const btnMacArm = document.getElementById('btn-mac-arm');
-    const btnMacIntel = document.getElementById('btn-mac-intel');
-    const subWin = document.getElementById('sub-win');
-    const subMacArm = document.getElementById('sub-mac-arm');
-    const subMacIntel = document.getElementById('sub-mac-intel');
-
-    versionLabel.textContent = `Última versió disponible: ${releaseData.tag_name}`;
-
-    if (!Array.isArray(releaseData.assets)) return;
-
-    const winAsset = releaseData.assets.find(a => a.name.toLowerCase().endsWith('.exe'));
-    const macArmAsset = releaseData.assets.find(a => {
-      const n = a.name.toLowerCase();
-      return n.endsWith('.zip') && (n.includes('applesilicon') || n.includes('arm64') || n.includes('m1'));
-    });
-    const macIntelAsset = releaseData.assets.find(a => {
-      const n = a.name.toLowerCase();
-      return n.endsWith('.zip') && (n.includes('intel') || n.includes('x86'));
-    });
-    // Fallback si hi ha un únic .zip genèric de macOS
-    const macGenericAsset = releaseData.assets.find(a => a.name.toLowerCase().endsWith('.zip'));
-
-    if (winAsset) {
-      btnWin.href = winAsset.browser_download_url;
-      subWin.textContent = winAsset.name;
-    }
-    if (macArmAsset) {
-      btnMacArm.href = macArmAsset.browser_download_url;
-      subMacArm.textContent = macArmAsset.name;
-    } else if (macGenericAsset) {
-      btnMacArm.href = macGenericAsset.browser_download_url;
-      subMacArm.textContent = macGenericAsset.name;
-    }
-    if (macIntelAsset) {
-      btnMacIntel.href = macIntelAsset.browser_download_url;
-      subMacIntel.textContent = macIntelAsset.name;
-    } else if (macGenericAsset) {
-      btnMacIntel.href = macGenericAsset.browser_download_url;
-      subMacIntel.textContent = macGenericAsset.name;
-    }
-  }
-
-  // Detecció automàtica de l'última Release de GitHub (provaCompilacio-releases)
-  async function loadLatestRelease() {
-    const versionLabel = document.getElementById('version-label');
-    try {
-      const response = await fetch('https://api.github.com/repos/evalvgal/provaCompilacio-releases/releases/latest');
-      if (!response.ok) throw new Error('No latest release');
-      const data = await response.json();
-      applyReleaseAssets(data);
-    } catch (err) {
-      try {
-        const listResp = await fetch('https://api.github.com/repos/evalvgal/provaCompilacio-releases/releases');
-        const list = await listResp.json();
-        if (Array.isArray(list) && list.length > 0) {
-          applyReleaseAssets(list[0]);
-          return;
-        }
-      } catch (_) {}
-      versionLabel.textContent = 'Consulta les versions disponibles a GitHub Releases';
-    }
-  }
-
-  loadLatestRelease();
-</script>
-
+  </main>
 </body>
 </html>
