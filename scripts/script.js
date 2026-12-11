@@ -29,7 +29,18 @@ function applyReleaseAssets(releaseData) {
   const subMacArm = document.getElementById('sub-mac-arm');
   const subMacIntel = document.getElementById('sub-mac-intel');
 
-  versionLabel.textContent = `Última versió disponible: ${releaseData.tag_name}`;
+  const rawDate = releaseData.published_at || releaseData.created_at;
+  const formattedDate = rawDate
+    ? new Date(rawDate).toLocaleDateString('ca-ES', {
+        day: '2-digit',
+        month: '2-digit',
+        year: 'numeric'
+      })
+    : '';
+
+  versionLabel.innerHTML = formattedDate
+    ? `<span class="version-text"><span class="version-main">Última versió disponible: ${releaseData.tag_name}</span><span class="version-date">Publicada el ${formattedDate}</span></span>`
+    : `<span class="version-text"><span class="version-main">Última versió disponible: ${releaseData.tag_name}</span></span>`;
 
   if (!Array.isArray(releaseData.assets)) return;
 
