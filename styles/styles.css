@@ -5,6 +5,8 @@
   --accent: #10b981;
   --manual: #0f766e;
   --manual-dark: #115e59;
+  --look: #92400e;
+  --look-dark: #78350f;
   --bg: #f8fafc;
   --card: #ffffff;
   --text: #1e293b;
@@ -169,6 +171,16 @@ header p {
 .btn-manual:hover {
   background: var(--manual-dark);
   box-shadow: 0 6px 16px rgba(15, 118, 110, 0.25);
+}
+
+.btn-look {
+  background: var(--look);
+  color: #ffffff;
+}
+
+.btn-look:hover {
+  background: var(--look-dark);
+  box-shadow: 0 6px 16px rgba(146, 64, 14, 0.25);
 }
 
 .sub-links {
