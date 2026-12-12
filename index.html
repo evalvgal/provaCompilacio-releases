@@ -10,16 +10,15 @@
 
 <header>
   <div class="badge-top">Entorn de Proves · 100% Offline</div>
+  <div class="version-pill">
+    <span class="dot"></span>
+    <span id="version-label">Carregant última versió disponible...</span>
+  </div>
   <h1>🏫 Portal de proves de la web (provaCompilacio)</h1>
   <p>Aplicació educativa interactiva per al reforç i l'aprenentatge pas a pas des d'Educació Infantil fins a Batxillerat. Sense instal·lacions complexes ni connexió a internet.</p>
 </header>
 
 <section class="download-box tabs-container">
-  <div class="version-pill">
-    <span class="dot"></span>
-    <span id="version-label">Carregant última versió disponible...</span>
-  </div>
-
   <nav class="tabs download-tabs" role="tablist">
     <button class="tab-btn active" data-tab="tab-descarrega">⬇️ Descarrega provaCompilacio</button>
     <button class="tab-btn" data-tab="tab-pdf">📘 PDF</button>
@@ -50,7 +49,7 @@
         <span>📘 Descarrega el Manual de l'aplicació</span>
         <small>Document PDF (.pdf)</small>
       </a>
-      <a href="Manual/iaDaina-v1.1.0-Alpha.2.pdf" target="_blank" rel="noopener" class="btn btn-look">
+      <a id="btn-view-manual" href="Manual/iaDaina-v1.1.0-Alpha.2.pdf" target="_blank" rel="noopener" class="btn btn-look">
         <span>👀 Veure el Manual d'iaDaina</span>
         <small>Document PDF (.pdf)</small>
       </a>
@@ -66,12 +65,12 @@
 
 <main class="tabs-container">
   <nav class="tabs" role="tablist">
-    <button class="tab-btn active" data-tab="instal-lacio">🚀 Primera obertura</button>
-    <button class="tab-btn" data-tab="continguts">📚 Manual per etapes</button>
+    <button class="tab-btn active" data-tab="instal-lacio">🚀 Instal·lació</button>
+    <button class="tab-btn" data-tab="continguts">📚 Guia ràpida</button>
     <button class="tab-btn" data-tab="dreceres">⌨️ Dreceres de teclat</button>
   </nav>
 
-  <!-- PESTANYA 1: PRIMERA OBERTURA -->
+  <!-- PESTANYA 1: INSTAL·LACIÓ -->
   <section id="instal-lacio" class="tab-panel active">
     <p style="margin-bottom: 1.5rem;">Com que <strong>iaDaina</strong> és una aplicació educativa independent (no publicada a les botigues oficials de Microsoft o Apple), la primera vegada que l'obriu el sistema operatiu us mostrarà un avís preventiu. Seguiu aquests passos senzills:</p>
 
@@ -107,7 +106,7 @@
     </div>
   </section>
 
-  <!-- PESTANYA 2: CONTINGUTS PER ETAPES -->
+  <!-- PESTANYA 2: GUIA RÀPIDA -->
   <section id="continguts" class="tab-panel">
     <p style="margin-bottom: 1.5rem;">Totes les activitats estan dissenyades amb navegació per menús en cascada, resolució guiada pas a pas i generació il·limitada d'exercicis nous.</p>
 
