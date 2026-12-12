@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏫</text></svg>" />
   <title>Portal de proves de la web (Proves) — Portal Oficial de Descàrrega i Manual d'Usuari</title>
   <link rel="stylesheet" href="styles/styles.css" />
 </head>
@@ -19,204 +20,263 @@
 </header>
 
 <section class="download-box tabs-container">
-  <nav class="tabs download-tabs" role="tablist">
+  <nav class="tabs folder-tabs download-tabs" role="tablist">
     <button class="tab-btn active" data-tab="tab-descarrega">⬇️ Descarrega provaCompilacio</button>
     <button class="tab-btn" data-tab="tab-pdf">📘 PDF</button>
+    <button class="tab-btn" data-tab="tab-versions-antigues">🕒 Versions antigues</button>
   </nav>
 
-  <!-- PESTANYA DESCÀRREGA: EXECUTABLES -->
-  <div id="tab-descarrega" class="tab-panel active">
-    <div class="btn-group">
-      <a id="btn-windows" href="https://github.com/evalvgal/provaCompilacio-releases/releases/latest" class="btn btn-win">
-        <span>🪟 Descarrega per a Windows</span>
-        <small id="sub-win">Executable (.exe)</small>
-      </a>
-      <a id="btn-mac-arm" href="https://github.com/evalvgal/provaCompilacio-releases/releases/latest" class="btn btn-mac-arm">
-        <span>🍎 macOS — Apple Silicon</span>
-        <small id="sub-mac-arm">Xips M1, M2, M3, M4 (.zip)</small>
-      </a>
-      <a id="btn-mac-intel" href="https://github.com/evalvgal/provaCompilacio-releases/releases/latest" class="btn btn-mac-intel">
-        <span>💻 macOS — Intel</span>
-        <small id="sub-mac-intel">Processadors Intel (.zip)</small>
-      </a>
-    </div>
-  </div>
+  <div class="folder-body">
+    <!-- PESTANYA DESCÀRREGA: WINDOWS I MACOS -->
+    <div id="tab-descarrega" class="tab-panel active tabs-container">
+      <nav class="tabs folder-tabs sub-download-tabs" role="tablist">
+        <button class="tab-btn active" data-tab="subtab-windows">
+          <svg class="win-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 5.45L10.94 4.37V11.5H3V5.45ZM3 18.55L10.94 19.63V12.5H3V18.55ZM11.82 19.75L21 21V12.5H11.82V19.75ZM11.82 4.25V11.5H21V3L11.82 4.25Z" fill="currentColor"/>
+          </svg>
+          <span>Windows</span>
+        </button>
+        <button class="tab-btn" data-tab="subtab-macos">
+          <svg class="apple-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z" fill="currentColor"/>
+          </svg>
+          <span>macOS</span>
+        </button>
+      </nav>
 
-  <!-- PESTANYA DESCÀRREGA: MANUAL PDF -->
-  <div id="tab-pdf" class="tab-panel">
-    <div class="btn-group">
-      <a href="https://raw.githubusercontent.com/evalvgal/provaCompilacio-releases/main/Manual/iaDaina-v1.1.0-Alpha.2.pdf" download="iaDaina-v1.1.0-Alpha.2.pdf" class="btn btn-manual">
-        <span>📘 Descarrega el Manual de l'aplicació</span>
-        <small>Document PDF (.pdf)</small>
-      </a>
-      <a id="btn-view-manual" href="Manual/iaDaina-v1.1.0-Alpha.2.pdf" target="_blank" rel="noopener" class="btn btn-look">
-        <span>👀 Veure el Manual d'iaDaina</span>
-        <small>Document PDF (.pdf)</small>
-      </a>
-    </div>
-  </div>
+      <div class="folder-body sub-folder-body">
+        <div id="subtab-windows" class="tab-panel active">
+          <div class="btn-group">
+            <a id="btn-windows" href="https://github.com/evalvgal/provaCompilacio-releases/releases/latest" class="btn btn-win">
+              <span class="btn-title-row">
+                <svg class="win-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M3 5.45L10.94 4.37V11.5H3V5.45ZM3 18.55L10.94 19.63V12.5H3V18.55ZM11.82 19.75L21 21V12.5H11.82V19.75ZM11.82 4.25V11.5H21V3L11.82 4.25Z" fill="currentColor"/>
+                </svg>
+                <span>Descarrega per a Windows</span>
+              </span>
+              <small id="sub-win">Executable (.exe)</small>
+            </a>
+          </div>
+        </div>
 
-  <div class="sub-links">
-    No cal instal·lar Python ni llibreries ·
-    <a href="https://github.com/evalvgal/provaCompilacio-releases/releases" target="_blank" rel="noopener">Veure totes les versions</a> ·
-    <a href="https://github.com/evalvgal/provaCompilacio" target="_blank" rel="noopener">Repositori de codi font</a>
+        <div id="subtab-macos" class="tab-panel">
+          <div class="btn-group">
+            <a id="btn-mac-arm" href="https://github.com/evalvgal/provaCompilacio-releases/releases/latest" class="btn btn-mac-arm">
+              <span class="btn-title-row">
+                <svg class="apple-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z" fill="currentColor"/>
+                </svg>
+                <span>macOS — Apple Silicon</span>
+              </span>
+              <small id="sub-mac-arm">Xips M1, M2, M3, M4 (.zip)</small>
+            </a>
+            <a id="btn-mac-intel" href="https://github.com/evalvgal/provaCompilacio-releases/releases/latest" class="btn btn-mac-intel">
+              <span>💻 macOS — Intel</span>
+              <small id="sub-mac-intel">Processadors Intel (.zip)</small>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PESTANYA DESCÀRREGA: MANUAL PDF -->
+    <div id="tab-pdf" class="tab-panel">
+      <div class="btn-group">
+        <a href="https://raw.githubusercontent.com/evalvgal/provaCompilacio-releases/main/Manual/iaDaina-v1.1.0-Alpha.2.pdf" download="iaDaina-v1.1.0-Alpha.2.pdf" class="btn btn-manual">
+          <span>📘 Descarrega el Manual de l'aplicació</span>
+          <small>Document PDF (.pdf)</small>
+        </a>
+        <a id="btn-view-manual" href="Manual/iaDaina-v1.1.0-Alpha.2.pdf" target="_blank" rel="noopener" class="btn btn-look">
+          <span>👀 Veure el Manual d'iaDaina</span>
+          <small>Document PDF (.pdf)</small>
+        </a>
+      </div>
+    </div>
+
+    <!-- PESTANYA VERSIONS ANTIGUES -->
+    <div id="tab-versions-antigues" class="tab-panel">
+      <div id="old-releases-filter" class="old-releases-filter"></div>
+      <div id="old-releases-list" class="old-releases-list">
+        <p class="old-releases-empty">Carregant versions anteriors...</p>
+      </div>
+      <div id="old-releases-pagination" class="old-releases-pagination"></div>
+      <div class="old-releases-footer">
+        <a href="https://github.com/evalvgal/provaCompilacio-releases/releases" target="_blank" rel="noopener">Veure totes les versions</a>
+      </div>
+    </div>
   </div>
 </section>
 
 <main class="tabs-container">
-  <nav class="tabs" role="tablist">
+  <nav class="tabs folder-tabs" role="tablist">
     <button class="tab-btn active" data-tab="instal-lacio">🚀 Instal·lació</button>
     <button class="tab-btn" data-tab="continguts">📚 Guia ràpida</button>
     <button class="tab-btn" data-tab="dreceres">⌨️ Dreceres de teclat</button>
   </nav>
 
-  <!-- PESTANYA 1: INSTAL·LACIÓ -->
-  <section id="instal-lacio" class="tab-panel active">
-    <p style="margin-bottom: 1.5rem;">Com que <strong>iaDaina</strong> és una aplicació educativa independent (no publicada a les botigues oficials de Microsoft o Apple), la primera vegada que l'obriu el sistema operatiu us mostrarà un avís preventiu. Seguiu aquests passos senzills:</p>
+  <div class="folder-body">
+    <!-- PESTANYA 1: INSTAL·LACIÓ -->
+    <section id="instal-lacio" class="tab-panel active">
+      <p style="margin-bottom: 1.5rem;">Com que <strong>iaDaina</strong> és una aplicació educativa independent (no publicada a les botigues oficials de Microsoft o Apple), la primera vegada que l'obriu el sistema operatiu us mostrarà un avís preventiu. Seguiu aquests passos senzills:</p>
 
-    <div class="grid-2">
-      <div class="card">
-        <h3>🪟 En ordinadors amb Windows</h3>
-        <ol>
-          <li>Feu doble clic sobre l'arxiu descarregat (<code>iaDaina(windows)-...exe</code>).</li>
-          <li>Si apareix la finestra blava de <strong>Windows SmartScreen</strong> (<em>"Windows va protegir el vostre PC"</em>):
-            <ul>
-              <li>Feu clic a <strong>Més informació</strong> (<em>More info</em>).</li>
-              <li>Si no us dona la opció d'executar <strong>Tanqueu la finestra</strong></li>
-            </ul>
-          </li>
-          <li>Feu clic amb el botó dret sobre el l'arxiu i seleccioneu l'opció <strong>Executa com a administrador</strong></li>
-        </ol>
+      <div class="grid-2">
+        <div class="card">
+          <h3>
+            <svg class="win-icon win-icon-lg" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 5.45L10.94 4.37V11.5H3V5.45ZM3 18.55L10.94 19.63V12.5H3V18.55ZM11.82 19.75L21 21V12.5H11.82V19.75ZM11.82 4.25V11.5H21V3L11.82 4.25Z" fill="currentColor"/>
+            </svg>
+            <span>En ordinadors amb Windows</span>
+          </h3>
+          <ol>
+            <li>Feu doble clic sobre l'arxiu descarregat (<code>iaDaina(windows)-...exe</code>).</li>
+            <li>Si apareix la finestra blava de <strong>Windows SmartScreen</strong> (<em>"Windows va protegir el vostre PC"</em>):
+              <ul>
+                <li>Feu clic a <strong>Més informació</strong> (<em>More info</em>).</li>
+                <li>Si no us dona la opció d'executar <strong>Tanqueu la finestra</strong></li>
+              </ul>
+            </li>
+            <li>Feu clic amb el botó dret sobre el l'arxiu i seleccioneu l'opció <strong>Executa com a administrador</strong></li>
+          </ol>
+        </div>
+
+        <div class="card">
+          <h3>
+            <svg class="apple-icon apple-icon-lg" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z" fill="currentColor"/>
+            </svg>
+            <span>En ordinadors Mac (macOS)</span>
+          </h3>
+          <ol>
+            <li>Trieu la versió segons el xip del vostre Mac (<em>menú Apple  &gt; Quant a aquest Mac</em>: <strong>Apple M1/M2/M3/M4</strong> o <strong>Intel</strong>).</li>
+            <li>Feu doble clic sobre el fitxer <code>.zip</code> descarregat per descomprimir-lo. Apareixerà l'aplicació <strong><code>iaDaina.app</code></strong>.</li>
+            <li><em>(Opcional)</em> Arrossegueu <code>iaDaina.app</code> a la vostra carpeta d'<strong>Aplicacions</strong> per tenir-la sempre a mà.</li>
+            <li>Feu <strong>clic dret</strong> (o <kbd>Control</kbd> + clic) sobre <code>iaDaina.app</code> i seleccioneu <strong>Obre</strong> (<em>Open</em>). Si macOS mostra un avís de seguretat, aneu a <strong>Configuració del Sistema &gt; Privadesa i seguretat</strong> i premeu <strong>Obre igualment</strong>.</li>
+          </ol>
+        </div>
       </div>
 
       <div class="card">
-        <h3>🍎 En ordinadors Mac (macOS)</h3>
-        <ol>
-          <li>Trieu la versió segons el xip del vostre Mac (<em>menú Apple  &gt; Quant a aquest Mac</em>: <strong>Apple M1/M2/M3/M4</strong> o <strong>Intel</strong>).</li>
-          <li>Feu doble clic sobre el fitxer <code>.zip</code> descarregat per descomprimir-lo. Apareixerà l'aplicació <strong><code>iaDaina.app</code></strong>.</li>
-          <li><em>(Opcional)</em> Arrossegueu <code>iaDaina.app</code> a la vostra carpeta d'<strong>Aplicacions</strong> per tenir-la sempre a mà.</li>
-          <li>Feu <strong>clic dret</strong> (o <kbd>Control</kbd> + clic) sobre <code>iaDaina.app</code> i seleccioneu <strong>Obre</strong> (<em>Open</em>). Si macOS mostra un avís de seguretat, aneu a <strong>Configuració del Sistema &gt; Privadesa i seguretat</strong> i premeu <strong>Obre igualment</strong>.</li>
-        </ol>
+        <h3>🔄 Com actualitzar l'aplicació?</h3>
+        <p>Cada vegada que es publiqui una millora o un nou bloc d'exercicis, els botons superiors d'aquesta pàgina enllaçaran automàticament a l'última versió. Només cal descarregar el nou fitxer i substituir l'anterior.</p>
       </div>
-    </div>
+    </section>
 
-    <div class="card">
-      <h3>🔄 Com actualitzar l'aplicació?</h3>
-      <p>Cada vegada que es publiqui una millora o un nou bloc d'exercicis, els botons superiors d'aquesta pàgina enllaçaran automàticament a l'última versió. Només cal descarregar el nou fitxer i substituir l'anterior.</p>
-    </div>
-  </section>
+    <!-- PESTANYA 2: GUIA RÀPIDA -->
+    <section id="continguts" class="tab-panel">
+      <p style="margin-bottom: 1.5rem;">Totes les activitats estan dissenyades amb navegació per menús en cascada, resolució guiada pas a pas i generació il·limitada d'exercicis nous.</p>
 
-  <!-- PESTANYA 2: GUIA RÀPIDA -->
-  <section id="continguts" class="tab-panel">
-    <p style="margin-bottom: 1.5rem;">Totes les activitats estan dissenyades amb navegació per menús en cascada, resolució guiada pas a pas i generació il·limitada d'exercicis nous.</p>
+      <div class="stage-block infantil">
+        <h3>🧸 Educació Infantil</h3>
+        <p class="stage-desc">Activitats visuals i tàctils pensades per a la pissarra digital.</p>
+        <ul class="app-list">
+          <li><strong>Dibuix animat:</strong> Dibuix lliure amb animació procedimental intel·ligent. Classifica automàticament els traços (onades, personatges caminant, mans que saluden o figures geomètriques) i els dona vida amb partícules.</li>
+          <li><strong>Lectoescriptura:</strong> Pràctica de l'escriptura de nombres (0-9) i lletres (majúscules i minúscules). Primer mostra una animació del traç correcte i després l'infant el ressegueix amb el dit.</li>
+        </ul>
+      </div>
 
-    <div class="stage-block infantil">
-      <h3>🧸 Educació Infantil</h3>
-      <p class="stage-desc">Activitats visuals i tàctils pensades per a la pissarra digital.</p>
-      <ul class="app-list">
-        <li><strong>Dibuix animat:</strong> Dibuix lliure amb animació procedimental intel·ligent. Classifica automàticament els traços (onades, personatges caminant, mans que saluden o figures geomètriques) i els dona vida amb partícules.</li>
-        <li><strong>Lectoescriptura:</strong> Pràctica de l'escriptura de nombres (0-9) i lletres (majúscules i minúscules). Primer mostra una animació del traç correcte i després l'infant el ressegueix amb el dit.</li>
-      </ul>
-    </div>
+      <div class="stage-block primaria">
+        <h3>🎒 Educació Primària</h3>
+        <p class="stage-desc">Menú en cascada dividit entre <strong>Llengua</strong> i <strong>Matemàtiques</strong>.</p>
+        <ul class="app-list">
+          <li><strong>Matemàtiques — Operacions amb nombres:</strong> Sumes i restes amb portades (nombres de 3 xifres), multiplicacions amb portades (1, 2 o 3 xifres) i divisions amb el mètode de la caixa (1, 2 o 3 xifres) amb explicació pas a pas i prova de la divisió.</li>
+          <li><strong>Matemàtiques — Operacions amb fraccions:</strong> Sumes i restes (mateix o diferent denominador amb càlcul de l'm.c.m.), multiplicacions i divisions en creu, totes amb reducció final mitjançant factors primers i M.C.D.</li>
+          <li><strong>Matemàtiques — Concepte UDC, Descomposició, m.c.m. i M.C.D.:</strong> Blocs de base 10 per a unitats, desenes i centenes; teoria i factorització en ratlla vertical pas a pas.</li>
+          <li><strong>Llengua — Accentuació i Diacrítics:</strong> Normes d'accentuació (agudes, planes i esdrúixoles) amb separació sil·làbica i mode joc; repàs dels 15 parells d'accents diacrítics amb exemples contextualitzats.</li>
+          <li><strong>Llengua — Diftongs, Hiats i Regla DUC:</strong> Teoria i exercicis de separació sil·làbica per a diftongs i hiats; regla mnemotècnica DUC per escriure nombres en lletres en català.</li>
+        </ul>
+      </div>
 
-    <div class="stage-block primaria">
-      <h3>🎒 Educació Primària</h3>
-      <p class="stage-desc">Menú en cascada dividit entre <strong>Llengua</strong> i <strong>Matemàtiques</strong>.</p>
-      <ul class="app-list">
-        <li><strong>Matemàtiques — Operacions amb nombres:</strong> Sumes i restes amb portades (nombres de 3 xifres), multiplicacions amb portades (1, 2 o 3 xifres) i divisions amb el mètode de la caixa (1, 2 o 3 xifres) amb explicació pas a pas i prova de la divisió.</li>
-        <li><strong>Matemàtiques — Operacions amb fraccions:</strong> Sumes i restes (mateix o diferent denominador amb càlcul de l'm.c.m.), multiplicacions i divisions en creu, totes amb reducció final mitjançant factors primers i M.C.D.</li>
-        <li><strong>Matemàtiques — Concepte UDC, Descomposició, m.c.m. i M.C.D.:</strong> Blocs de base 10 per a unitats, desenes i centenes; teoria i factorització en ratlla vertical pas a pas.</li>
-        <li><strong>Llengua — Accentuació i Diacrítics:</strong> Normes d'accentuació (agudes, planes i esdrúixoles) amb separació sil·làbica i mode joc; repàs dels 15 parells d'accents diacrítics amb exemples contextualitzats.</li>
-        <li><strong>Llengua — Diftongs, Hiats i Regla DUC:</strong> Teoria i exercicis de separació sil·làbica per a diftongs i hiats; regla mnemotècnica DUC per escriure nombres en lletres en català.</li>
-      </ul>
-    </div>
+      <div class="stage-block eso">
+        <h3>📐 Educació Secundària Obligatòria (ESO)</h3>
+        <p class="stage-desc">Reforç d'estructures gramaticals i àlgebra pas a pas.</p>
+        <ul class="app-list">
+          <li><strong>Llengua — Anàlisi sintàctica:</strong> Construcció pas a pas de l'arbre sintàctic descendent en català (categories morfològiques, determinants, complements, subjecte i predicat) amb nivells fàcil i difícil.</li>
+          <li><strong>Matemàtiques — Equacions:</strong> Resolució pas a pas d'equacions de 1r i 2n grau (amb recordatori visual de la fórmula).</li>
+          <li><strong>Matemàtiques — Polinomis:</strong> Sumes, restes, multiplicacions i divisions amb notació de superíndex i prova de la divisió.</li>
+          <li><strong>Matemàtiques — Sistemes d'equacions:</strong> Resolució amb 2 incògnites triant entre substitució, igualació o reducció amb fraccions verticals i panell explicatiu.</li>
+        </ul>
+      </div>
 
-    <div class="stage-block eso">
-      <h3>📐 Educació Secundària Obligatòria (ESO)</h3>
-      <p class="stage-desc">Reforç d'estructures gramaticals i àlgebra pas a pas.</p>
-      <ul class="app-list">
-        <li><strong>Llengua — Anàlisi sintàctica:</strong> Construcció pas a pas de l'arbre sintàctic descendent en català (categories morfològiques, determinants, complements, subjecte i predicat) amb nivells fàcil i difícil.</li>
-        <li><strong>Matemàtiques — Equacions:</strong> Resolució pas a pas d'equacions de 1r i 2n grau (amb recordatori visual de la fórmula).</li>
-        <li><strong>Matemàtiques — Polinomis:</strong> Sumes, restes, multiplicacions i divisions amb notació de superíndex i prova de la divisió.</li>
-        <li><strong>Matemàtiques — Sistemes d'equacions:</strong> Resolució amb 2 incògnites triant entre substitució, igualació o reducció amb fraccions verticals i panell explicatiu.</li>
-      </ul>
-    </div>
+      <div class="stage-block batxillerat">
+        <h3>🎓 Batxillerat</h3>
+        <p class="stage-desc">Càlcul diferencial i integral amb tres nivells de dificultat (fàcil, intermig i difícil).</p>
+        <ul class="app-list">
+          <li><strong>Matemàtiques — Derivades:</strong> Des de potències i polinomis fins a regla de la cadena, quocients i exponencials, amb superíndexs i fraccions verticals reals.</li>
+          <li><strong>Matemàtiques — Integrals:</strong> Resolució guiada pas a pas en tres nivells de dificultat i generació instantània de noves funcions.</li>
+        </ul>
+      </div>
+    </section>
 
-    <div class="stage-block batxillerat">
-      <h3>🎓 Batxillerat</h3>
-      <p class="stage-desc">Càlcul diferencial i integral amb tres nivells de dificultat (fàcil, intermig i difícil).</p>
-      <ul class="app-list">
-        <li><strong>Matemàtiques — Derivades:</strong> Des de potències i polinomis fins a regla de la cadena, quocients i exponencials, amb superíndexs i fraccions verticals reals.</li>
-        <li><strong>Matemàtiques — Integrals:</strong> Resolució guiada pas a pas en tres nivells de dificultat i generació instantània de noves funcions.</li>
-      </ul>
-    </div>
-  </section>
+    <!-- PESTANYA 3: DRECERES DE TECLAT -->
+    <section id="dreceres" class="tab-panel">
+      <input type="text" id="shortcut-search" class="search-box" placeholder="🔍 Cerca una aplicació o tecla (ex: Sintaxi, F11, Fraccions, Intro)..." />
 
-  <!-- PESTANYA 3: DRECERES DE TECLAT -->
-  <section id="dreceres" class="tab-panel">
-    <input type="text" id="shortcut-search" class="search-box" placeholder="🔍 Cerca una aplicació o tecla (ex: Sintaxi, F11, Fraccions, Intro)..." />
+      <h3 style="margin-bottom: 0.75rem;">Dreceres generals (tota l'aplicació)</h3>
+      <div class="table-responsive">
+        <table class="shortcut-table">
+          <thead>
+            <tr>
+              <th style="width: 28%;">Tecla</th>
+              <th>Funció</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><kbd>F11</kbd></td>
+              <td>Alterna entre el mode de <strong>pantalla completa</strong> i el mode finestra. <em>(En alguns portàtils: <kbd>Fn</kbd> + <kbd>F11</kbd>)</em>.</td>
+            </tr>
+            <tr>
+              <td><kbd>Esc</kbd></td>
+              <td>Tanca completament l'aplicació des de qualsevol pantalla.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
 
-    <h3 style="margin-bottom: 0.75rem;">Dreceres generals (tota l'aplicació)</h3>
-    <table class="shortcut-table">
-      <thead>
-        <tr>
-          <th style="width: 28%;">Tecla</th>
-          <th>Funció</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><kbd>F11</kbd></td>
-          <td>Alterna entre el mode de <strong>pantalla completa</strong> i el mode finestra. <em>(En alguns portàtils: <kbd>Fn</kbd> + <kbd>F11</kbd>)</em>.</td>
-        </tr>
-        <tr>
-          <td><kbd>Esc</kbd></td>
-          <td>Tanca completament l'aplicació des de qualsevol pantalla.</td>
-        </tr>
-      </tbody>
-    </table>
+      <h3 style="margin-bottom: 0.75rem;">Dreceres per aplicació</h3>
+      <div class="table-responsive">
+        <table class="shortcut-table" id="apps-shortcut-table">
+          <thead>
+            <tr>
+              <th style="width: 20%;">Etapa</th>
+              <th style="width: 28%;">Aplicació</th>
+              <th style="width: 22%;">Tecla</th>
+              <th>Funció</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Infantil</td><td>Dibuix animat</td><td><kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Y</kbd></td><td>Desfà o refà l'últim traç.</td></tr>
+            <tr><td>Infantil</td><td>Lectoescriptura</td><td>Lletra / Número</td><td>Escriu l'element a resseguir.</td></tr>
+            <tr><td>Infantil</td><td>Lectoescriptura</td><td><kbd>Retrocés</kbd> / <kbd>Intro</kbd></td><td>Esborra o confirma l'element i inicia l'animació.</td></tr>
 
-    <h3 style="margin-bottom: 0.75rem;">Dreceres per aplicació</h3>
-    <table class="shortcut-table" id="apps-shortcut-table">
-      <thead>
-        <tr>
-          <th style="width: 20%;">Etapa</th>
-          <th style="width: 28%;">Aplicació</th>
-          <th style="width: 22%;">Tecla</th>
-          <th>Funció</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr><td>Infantil</td><td>Dibuix animat</td><td><kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Y</kbd></td><td>Desfà o refà l'últim traç.</td></tr>
-        <tr><td>Infantil</td><td>Lectoescriptura</td><td>Lletra / Número</td><td>Escriu l'element a resseguir.</td></tr>
-        <tr><td>Infantil</td><td>Lectoescriptura</td><td><kbd>Retrocés</kbd> / <kbd>Intro</kbd></td><td>Esborra o confirma l'element i inicia l'animació.</td></tr>
+            <tr><td>Primària</td><td>Diacrítics i Accentuació</td><td><kbd>←</kbd> / <kbd>→</kbd></td><td>Norma anterior / següent.</td></tr>
+            <tr><td>Primària</td><td>Diftongs i hiats</td><td>Text / <kbd>Retrocés</kbd></td><td>Escriu o esborra la separació en síl·labes.</td></tr>
+            <tr><td>Primària</td><td>Diftongs i hiats</td><td><kbd>Intro</kbd></td><td>Valida la resposta; un cop corregida, carrega un exercici nou.</td></tr>
+            <tr><td>Primària</td><td>Regla DUC</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd></td><td>Avança al pas següent.</td></tr>
+            <tr><td>Primària</td><td>Regla DUC</td><td><kbd>→</kbd> / <kbd>N</kbd></td><td>Genera un nombre nou.</td></tr>
+            <tr><td>Primària</td><td>Concepte UDC</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd></td><td>Avança al pas següent o al nombre nou.</td></tr>
+            <tr><td>Primària</td><td>Descomposició, MCM/MCD, Fraccions i Nombres</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd></td><td>Avança al pas següent de l'operació.</td></tr>
+            <tr><td>Primària</td><td>Descomposició, MCM/MCD, Fraccions i Nombres</td><td><kbd>N</kbd></td><td>Genera un exercici nou.</td></tr>
 
-        <tr><td>Primària</td><td>Diacrítics i Accentuació</td><td><kbd>←</kbd> / <kbd>→</kbd></td><td>Norma anterior / següent.</td></tr>
-        <tr><td>Primària</td><td>Diftongs i hiats</td><td>Text / <kbd>Retrocés</kbd></td><td>Escriu o esborra la separació en síl·labes.</td></tr>
-        <tr><td>Primària</td><td>Diftongs i hiats</td><td><kbd>Intro</kbd></td><td>Valida la resposta; un cop corregida, carrega un exercici nou.</td></tr>
-        <tr><td>Primària</td><td>Regla DUC</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd></td><td>Avança al pas següent.</td></tr>
-        <tr><td>Primària</td><td>Regla DUC</td><td><kbd>→</kbd> / <kbd>N</kbd></td><td>Genera un nombre nou.</td></tr>
-        <tr><td>Primària</td><td>Concepte UDC</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd></td><td>Avança al pas següent o al nombre nou.</td></tr>
-        <tr><td>Primària</td><td>Descomposició, MCM/MCD, Fraccions i Nombres</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd></td><td>Avança al pas següent de l'operació.</td></tr>
-        <tr><td>Primària</td><td>Descomposició, MCM/MCD, Fraccions i Nombres</td><td><kbd>N</kbd></td><td>Genera un exercici nou.</td></tr>
+            <tr><td>ESO</td><td>Sintaxi (menú)</td><td><kbd>1</kbd> / <kbd>2</kbd></td><td>Inicia el nivell fàcil / difícil.</td></tr>
+            <tr><td>ESO</td><td>Sintaxi (exercici)</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd> / <kbd>Retrocés</kbd></td><td>Pas següent / Frase nova / Torna al menú.</td></tr>
+            <tr><td>ESO</td><td>Equacions</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd></td><td>Pas següent / Equació nova.</td></tr>
+            <tr><td>ESO</td><td>Polinomis (menú)</td><td><kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd> / <kbd>4</kbd></td><td>Suma / Resta / Multiplicació / Divisió.</td></tr>
+            <tr><td>ESO</td><td>Polinomis (exercici)</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd> / <kbd>Retrocés</kbd></td><td>Pas següent / Exercici nou / Torna al menú.</td></tr>
+            <tr><td>ESO</td><td>Sistemes</td><td><kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd></td><td>Substitució / Igualació / Reducció.</td></tr>
+            <tr><td>ESO</td><td>Sistemes</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd></td><td>Pas següent / Sistema nou.</td></tr>
 
-        <tr><td>ESO</td><td>Sintaxi (menú)</td><td><kbd>1</kbd> / <kbd>2</kbd></td><td>Inicia el nivell fàcil / difícil.</td></tr>
-        <tr><td>ESO</td><td>Sintaxi (exercici)</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd> / <kbd>Retrocés</kbd></td><td>Pas següent / Frase nova / Torna al menú.</td></tr>
-        <tr><td>ESO</td><td>Equacions</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd></td><td>Pas següent / Equació nova.</td></tr>
-        <tr><td>ESO</td><td>Polinomis (menú)</td><td><kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd> / <kbd>4</kbd></td><td>Suma / Resta / Multiplicació / Divisió.</td></tr>
-        <tr><td>ESO</td><td>Polinomis (exercici)</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd> / <kbd>Retrocés</kbd></td><td>Pas següent / Exercici nou / Torna al menú.</td></tr>
-        <tr><td>ESO</td><td>Sistemes</td><td><kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd></td><td>Substitució / Igualació / Reducció.</td></tr>
-        <tr><td>ESO</td><td>Sistemes</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd></td><td>Pas següent / Sistema nou.</td></tr>
+            <tr><td>Batxillerat</td><td>Derivades i Integrals (menú)</td><td><kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd></td><td>Inicia el nivell fàcil / intermig / difícil.</td></tr>
+            <tr><td>Batxillerat</td><td>Derivades i Integrals (exercici)</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd> / <kbd>Retrocés</kbd></td><td>Pas següent / Exercici nou / Torna al menú.</td></tr>
+          </tbody>
+        </table>
+      </div>
 
-        <tr><td>Batxillerat</td><td>Derivades i Integrals (menú)</td><td><kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd></td><td>Inicia el nivell fàcil / intermig / difícil.</td></tr>
-        <tr><td>Batxillerat</td><td>Derivades i Integrals (exercici)</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd> / <kbd>Retrocés</kbd></td><td>Pas següent / Exercici nou / Torna al menú.</td></tr>
-      </tbody>
-    </table>
-
-    <div class="note">
-      <strong>Nota:</strong> Allà on s'indica <kbd>Intro</kbd>, també funciona la tecla Intro del teclat numèric (excepte a Concepte UDC, Regla DUC, Sumes i Restes de nombres). A Integrals, al menú de nivells també es poden fer servir les xifres 1, 2 i 3 del teclat numèric.
-    </div>
-  </section>
+      <div class="note">
+        <strong>Nota:</strong> Allà on s'indica <kbd>Intro</kbd>, també funciona la tecla Intro del teclat numèric (excepte a Concepte UDC, Regla DUC, Sumes i Restes de nombres). A Integrals, al menú de nivells també es poden fer servir les xifres 1, 2 i 3 del teclat numèric.
+      </div>
+    </section>
+  </div>
 </main>
 
 <footer>
