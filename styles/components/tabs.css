@@ -1,0 +1,147 @@
+/* ============================================================
+   Pestanyes estil carpeta i panells
+   ============================================================ */
+
+.download-tabs {
+  justify-content: flex-start;
+  padding-left: 0.5rem;
+}
+
+.sub-download-tabs {
+  justify-content: flex-start;
+  gap: 0.35rem;
+  padding-left: 0.5rem;
+}
+
+.sub-download-tabs .tab-btn {
+  padding: 0.65rem 1.2rem;
+  font-size: 0.95rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+/* Pestanyes estil carpeta / marc */
+
+.tabs.folder-tabs {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
+  gap: 0.35rem;
+  border-bottom: none;
+  margin-bottom: -1px;
+  padding-bottom: 1px;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+  position: relative;
+  z-index: 2;
+}
+
+.folder-tabs .tab-btn {
+  flex-shrink: 0;
+  white-space: nowrap;
+  background: #f1f5f9;
+  border: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  border-radius: 12px 12px 0 0;
+  padding: 0.7rem 1.15rem;
+  font-size: clamp(0.9rem, 2.5vw, 1rem);
+  font-weight: 700;
+  color: var(--muted);
+  cursor: pointer;
+  margin-bottom: -1px;
+  transition: background 0.15s, color 0.15s;
+  min-height: 44px;
+}
+
+.folder-tabs .tab-btn:hover {
+  background: #e2e8f0;
+  color: var(--text);
+}
+
+.folder-tabs .tab-btn.active {
+  background: var(--card);
+  color: var(--primary);
+  border-color: var(--border);
+  border-bottom-color: var(--card);
+}
+
+.folder-body {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: clamp(1rem, 3.5vw, 1.5rem);
+  position: relative;
+  z-index: 1;
+  text-align: left;
+  min-width: 0;
+}
+
+.sub-folder-body {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: clamp(0.9rem, 3vw, 1.25rem) clamp(0.5rem, 2vw, 1rem) 0.5rem;
+}
+
+.close-tab {
+  display: inline-block;
+  margin-left: 0.45rem;
+  padding: 0.1rem 0.5rem;
+  border-radius: 4px;
+  font-size: 1.1rem;
+  line-height: 1.2;
+  color: var(--muted);
+  transition: background 0.15s, color 0.15s;
+}
+
+.close-tab:hover {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.tab-panel {
+  display: none;
+  min-width: 0;
+}
+
+.tab-panel.active {
+  display: block;
+}
+
+/* Indicadors de desplaçament (la classe es posa amb JS quan hi ha pestanyes amagades) */
+
+.tabs.folder-tabs.fade-right {
+  -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 36px), transparent);
+  mask-image: linear-gradient(to right, #000 calc(100% - 36px), transparent);
+}
+
+.tabs.folder-tabs.fade-left {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 36px);
+  mask-image: linear-gradient(to right, transparent, #000 36px);
+}
+
+.tabs.folder-tabs.fade-left.fade-right {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 36px, #000 calc(100% - 36px), transparent);
+  mask-image: linear-gradient(to right, transparent, #000 36px, #000 calc(100% - 36px), transparent);
+}
+
+@media (max-width: 600px) {
+  .tabs.folder-tabs {
+    padding-left: 0.25rem;
+    padding-right: 0.25rem;
+    gap: 0.25rem;
+  }
+
+  .folder-tabs .tab-btn {
+    padding: 0.6rem 0.85rem;
+    font-size: 0.88rem;
+  }
+
+  .sub-download-tabs .tab-btn {
+    padding: 0.55rem 0.85rem;
+    font-size: 0.86rem;
+  }
+}

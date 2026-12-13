@@ -1,0 +1,20 @@
+/* ============================================================
+   Estructura general: caixa de descàrrega i contingut principal
+   ============================================================ */
+
+.download-box {
+  max-width: 960px;
+  margin: -2.2rem auto 2.5rem;
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+  border: none;
+  padding: 0 clamp(0.75rem, 3vw, 1rem);
+  text-align: center;
+}
+
+main {
+  max-width: 1040px;
+  margin: 0 auto 4rem;
+  padding: 0 clamp(0.75rem, 3vw, 1.5rem);
+}

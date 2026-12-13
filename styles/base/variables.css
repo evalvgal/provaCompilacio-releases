@@ -1,0 +1,23 @@
+/* ============================================================
+   Variables globals (colors i tokens de disseny)
+   ============================================================ */
+
+:root {
+  --primary: #2563eb;
+  --primary-dark: #1d4ed8;
+  --secondary: #0f172a;
+  --accent: #10b981;
+  --manual: #0f766e;
+  --manual-dark: #115e59;
+  --look: #92400e;
+  --look-dark: #78350f;
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #1e293b;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --infantil: #f59e0b;
+  --primaria: #10b981;
+  --eso: #3b82f6;
+  --batxillerat: #8b5cf6;
+}

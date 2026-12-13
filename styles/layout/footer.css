@@ -1,0 +1,18 @@
+/* ============================================================
+   Peu de pàgina
+   ============================================================ */
+
+footer {
+  text-align: center;
+  padding: 2rem clamp(1rem, 4vw, 1.5rem);
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: clamp(0.82rem, 2.4vw, 0.9rem);
+  overflow-wrap: anywhere;
+}
+
+footer a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+}

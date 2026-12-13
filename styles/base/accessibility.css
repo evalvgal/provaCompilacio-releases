@@ -1,0 +1,30 @@
+/* ============================================================
+   Accessibilitat: focus visible i moviment reduït (es carrega l'últim)
+   ============================================================ */
+
+/* Foc visible per a teclat */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+summary:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 2px;
+}
+
+.folder-tabs .tab-btn:focus-visible {
+  outline-offset: -3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  .btn:hover {
+    transform: none;
+  }
+}

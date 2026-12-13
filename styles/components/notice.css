@@ -1,0 +1,20 @@
+/* ============================================================
+   Notes destacades i missatges
+   ============================================================ */
+
+.note {
+  background: #fefce8;
+  border: 1px solid #fde047;
+  color: #854d0e;
+  padding: 1rem 1.25rem;
+  border-radius: 10px;
+  font-size: clamp(0.88rem, 2.5vw, 0.95rem);
+  margin-top: 1rem;
+}
+
+.partial-error {
+  color: var(--muted);
+  font-size: 0.95rem;
+  text-align: center;
+  padding: 1rem 0;
+}

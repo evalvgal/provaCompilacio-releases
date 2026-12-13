@@ -1,0 +1,36 @@
+/* ============================================================
+   Icones de Windows i Apple (sprite SVG)
+   ============================================================ */
+
+.win-icon,
+.apple-icon {
+  width: 1em;
+  height: 1em;
+  display: inline-block;
+  vertical-align: -0.12em;
+  flex-shrink: 0;
+}
+
+.win-icon {
+  color: #0078d4;
+}
+
+.apple-icon {
+  color: currentColor;
+}
+
+.btn-win .win-icon {
+  color: #ffffff;
+}
+
+.win-icon-lg,
+.apple-icon-lg {
+  width: 1.15em;
+  height: 1.15em;
+}
+
+.btn-title-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}

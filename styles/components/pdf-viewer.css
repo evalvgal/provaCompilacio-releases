@@ -1,0 +1,37 @@
+/* ============================================================
+   Visor del manual en PDF
+   ============================================================ */
+
+.pdf-viewer-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  background: #f1f5f9;
+  border: 1px solid var(--border);
+  border-bottom: none;
+  border-radius: 12px 12px 0 0;
+  padding: 0.65rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.pdf-viewer-header a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.pdf-viewer-header a:hover {
+  text-decoration: underline;
+}
+
+.pdf-iframe {
+  width: 100%;
+  height: clamp(380px, 75vh, 760px);
+  border: 1px solid var(--border);
+  border-radius: 0 0 12px 12px;
+  background: #ffffff;
+  display: block;
+}
