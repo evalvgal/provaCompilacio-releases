@@ -1,8 +1,4 @@
-import {
-  RELEASES_API,
-  RELEASES_CACHE_KEY,
-  RELEASES_CACHE_TTL_MS
-} from '../config.js';
+import { RELEASES_API, RELEASES_CACHE_KEY } from '../config.js';
 import { getReleaseTimestamp } from './release-assets.js';
 
 /** Es queda només amb les dades que necessita la web (la memòria cau pesa menys). */
@@ -20,20 +16,20 @@ function slimRelease(release) {
   };
 }
 
-function readCache({ ignoreAge }) {
+/** Còpia de reserva: només s'usa si GitHub no respon (sense xarxa o límit de peticions). */
+function readBackup() {
   try {
     const raw = sessionStorage.getItem(RELEASES_CACHE_KEY);
     if (!raw) return null;
     const cached = JSON.parse(raw);
     if (!cached || !Array.isArray(cached.data)) return null;
-    if (!ignoreAge && Date.now() - cached.t > RELEASES_CACHE_TTL_MS) return null;
     return cached.data;
   } catch (_) {
     return null;
   }
 }
 
-function writeCache(data) {
+function writeBackup(data) {
   try {
     sessionStorage.setItem(RELEASES_CACHE_KEY, JSON.stringify({ t: Date.now(), data }));
   } catch (_) {
@@ -42,7 +38,12 @@ function writeCache(data) {
 }
 
 async function fetchFromGitHub() {
-  const response = await fetch(RELEASES_API, { headers: { Accept: 'application/vnd.github+json' } });
+  // cache: 'no-cache' obliga el navegador a preguntar a GitHub cada vegada (petició condicional
+  // amb ETag). Si no hi ha canvis, GitHub respon 304 i no compta contra el límit de peticions.
+  const response = await fetch(RELEASES_API, {
+    cache: 'no-cache',
+    headers: { Accept: 'application/vnd.github+json' }
+  });
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
   const list = await response.json();
   if (!Array.isArray(list)) throw new Error('Format inesperat');
@@ -50,22 +51,21 @@ async function fetchFromGitHub() {
 }
 
 /**
+ * Consulta sempre GitHub (així una release nova apareix en refrescar la pàgina).
  * Retorna les releases ordenades de més nova a més antiga (incloses les pre-release).
  *  - Array amb versions: tot correcte.
  *  - Array buit: encara no hi ha cap versió publicada.
  *  - null: no s'han pogut obtenir (sense xarxa, límit de l'API de GitHub...).
  */
 export async function getReleases() {
-  let releases = readCache({ ignoreAge: false });
+  let releases;
 
-  if (!releases) {
-    try {
-      releases = await fetchFromGitHub();
-      writeCache(releases);
-    } catch (_) {
-      // Si GitHub limita les peticions o no hi ha xarxa, s'usa l'última còpia guardada
-      releases = readCache({ ignoreAge: true });
-    }
+  try {
+    releases = await fetchFromGitHub();
+    writeBackup(releases);
+  } catch (_) {
+    // Si GitHub limita les peticions o no hi ha xarxa, s'usa l'última còpia guardada
+    releases = readBackup();
   }
 
   if (!releases) return null;

@@ -10,9 +10,8 @@ const GITHUB_REPO = 'provaCompilacio-releases';
 export const RELEASES_API = `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/releases?per_page=100`;
 export const RELEASES_PAGE = `https://github.com/${GITHUB_OWNER}/${GITHUB_REPO}/releases`;
 
-// Memòria cau de les versions (sessionStorage) per no esgotar el límit de l'API de GitHub
+// Còpia de reserva de les versions (sessionStorage), només per si GitHub no respon
 export const RELEASES_CACHE_KEY = 'iaDaina.releases.v1';
-export const RELEASES_CACHE_TTL_MS = 30 * 60 * 1000; // 30 minuts
 
 // Versions antigues
 export const OLD_RELEASES_PER_PAGE = 5;
