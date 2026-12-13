@@ -59,17 +59,17 @@ Cal publicar-la tal com està; **no es pot obrir fent doble clic a `index.html`*
           filter.js                     Desplegable de filtre
           list.js                       Llistat i paginació
 
-## On toco si vull...
+## On toco si vull
 
-| Vull...                                   | Fitxer                                   |
-|-------------------------------------------|------------------------------------------|
-| Canviar el text d'instal·lació            | partials/installation.html               |
-| Afegir una activitat a la guia ràpida     | partials/quick-guide.html                |
+| Vull...                                   | Fitxer                                                          |
+|-------------------------------------------|-----------------------------------------------------------------|
+| Canviar el text d'instal·lació            | partials/installation.html                                      |
+| Afegir una activitat a la guia ràpida     | partials/quick-guide.html                                       |
 | Afegir una drecera de teclat              | partials/keyboard-shortcuts.html (amb data-label a cada cel·la) |
-| Canviar colors                            | styles/base/variables.css                |
-| Canviar el repositori de GitHub           | scripts/config.js                        |
-| Canviar la versió mínima d'un sistema     | index.html (línies «Requereix ...»)      |
-| Canviar el nom del PDF del manual         | index.html (busca «Manual/»)             |
+| Canviar colors                            | styles/base/variables.css                                       |
+| Canviar el repositori de GitHub           | scripts/config.js                                               |
+| Canviar la versió mínima d'un sistema     | index.html (línies «Requereix ...»)                             |
+| Canviar el nom del PDF del manual         | index.html (busca «Manual/»)                                    |
 
 ## Fitxers antics que cal esborrar del repositori
 
