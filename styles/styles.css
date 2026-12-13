@@ -24,16 +24,11 @@
   padding: 0;
 }
 
-html {
-  overflow-x: hidden;
-}
-
 body {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   background-color: var(--bg);
   color: var(--text);
   line-height: 1.6;
-  overflow-x: hidden;
 }
 
 header {
@@ -563,7 +558,8 @@ main {
   -webkit-overflow-scrolling: touch;
   gap: 0.35rem;
   border-bottom: none;
-  margin-bottom: 0;
+  margin-bottom: -1px;
+  padding-bottom: 1px;
   padding-left: 0.5rem;
   padding-right: 0.5rem;
   position: relative;
@@ -770,7 +766,7 @@ main {
 
 table {
   width: 100%;
-  min-width: 520px;
+  min-width: 0;
   border-collapse: collapse;
   background: var(--card);
   border: 1px solid var(--border);
@@ -866,4 +862,154 @@ footer a {
     flex: 1 1 auto;
     justify-content: center;
   }
+}
+
+/* ============================================================
+   MILLORES: tàctil, accessibilitat i mòbil
+   ============================================================ */
+
+/* Versió mínima del sistema dins els botons de descàrrega */
+.btn small.btn-req {
+  margin-top: 0.2rem;
+  padding-top: 0.3rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.28);
+  font-size: 0.74rem;
+  font-weight: 600;
+  opacity: 0.95;
+}
+
+/* Foc visible per a teclat */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+summary:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 2px;
+}
+
+.folder-tabs .tab-btn:focus-visible {
+  outline-offset: -3px;
+}
+
+/* Indicadors de desplaçament a les pestanyes (es posen amb JS) */
+.tabs.folder-tabs.fade-right {
+  -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 36px), transparent);
+  mask-image: linear-gradient(to right, #000 calc(100% - 36px), transparent);
+}
+
+.tabs.folder-tabs.fade-left {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 36px);
+  mask-image: linear-gradient(to right, transparent, #000 36px);
+}
+
+.tabs.folder-tabs.fade-left.fade-right {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 36px, #000 calc(100% - 36px), transparent);
+  mask-image: linear-gradient(to right, transparent, #000 36px, #000 calc(100% - 36px), transparent);
+}
+
+/* Zones tàctils d'almenys 44 px (pissarres digitals i mòbils) */
+.folder-tabs .tab-btn,
+.page-btn,
+.version-filter-clear,
+.multiselect-toggle,
+.multiselect-option,
+.old-release-link,
+.search-box {
+  min-height: 44px;
+}
+
+.page-btn {
+  min-width: 44px;
+  padding: 0.4rem 0.85rem;
+}
+
+.old-release-link {
+  padding: 0.4rem 0.85rem;
+}
+
+.multiselect-checkbox {
+  width: 20px;
+  height: 20px;
+}
+
+.multiselect-menu {
+  max-width: calc(100vw - 2rem);
+}
+
+.close-tab {
+  padding: 0.1rem 0.5rem;
+}
+
+
+@media (max-width: 640px) {
+  /* Taula de dreceres per aplicació: cada fila es converteix en una targeta */
+  .table-responsive:has(.table-stack) {
+    overflow-x: visible;
+  }
+
+  .table-stack,
+  .table-stack tbody,
+  .table-stack tr,
+  .table-stack td {
+    display: block;
+    width: 100%;
+  }
+
+  .table-stack {
+    border: none;
+    background: transparent;
+  }
+
+  .table-stack thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+  }
+
+  .table-stack tr {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    margin-bottom: 0.75rem;
+    padding: 0.35rem 0;
+  }
+
+  .table-stack td {
+    display: block;
+    border-bottom: none;
+    padding: 0.35rem 0.9rem;
+    overflow-wrap: anywhere;
+  }
+
+  .table-stack td::before {
+    content: attr(data-label);
+    display: block;
+    margin-bottom: 0.1rem;
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    color: var(--muted);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  .btn:hover {
+    transform: none;
+  }
+}
+
+.version-pill a {
+  color: #ffffff;
+  text-decoration: underline;
+  font-weight: 700;
 }

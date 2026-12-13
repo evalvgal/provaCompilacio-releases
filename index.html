@@ -4,24 +4,24 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏫</text></svg>" />
-  <title>Portal de proves de la web (Proves) — Portal Oficial de Descàrrega i Manual d'Usuari</title>
+  <title>iaDaina — Portal Oficial de Descàrrega</title>
   <link rel="stylesheet" href="styles/styles.css" />
 </head>
 <body>
 
 <header>
-  <div class="badge-top">Entorn de Proves · 100% Offline</div>
+  <div class="badge-top">100% Offline · Ideal per a Pissarres Digitals Tàctils</div>
   <div class="version-pill">
     <span class="dot"></span>
     <span id="version-label">Carregant última versió disponible...</span>
   </div>
-  <h1>🏫 Portal de proves de la web (provaCompilacio)</h1>
+  <h1>🏫 iaDaina — Portal Oficial de Descàrrega</h1>
   <p>Aplicació educativa interactiva per al reforç i l'aprenentatge pas a pas des d'Educació Infantil fins a Batxillerat. Sense instal·lacions complexes ni connexió a internet.</p>
 </header>
 
 <section class="download-box tabs-container">
   <nav class="tabs folder-tabs download-tabs" role="tablist">
-    <button class="tab-btn active" data-tab="tab-descarrega">⬇️ Descarrega provaCompilacio</button>
+    <button class="tab-btn active" data-tab="tab-descarrega">⬇️ Descarrega iaDaina</button>
     <button class="tab-btn" data-tab="tab-pdf">📘 PDF</button>
     <button class="tab-btn" data-tab="tab-versions-antigues">🕒 Versions antigues</button>
   </nav>
@@ -47,7 +47,7 @@
       <div class="folder-body sub-folder-body">
         <div id="subtab-windows" class="tab-panel active">
           <div class="btn-group">
-            <a id="btn-windows" href="https://github.com/evalvgal/provaCompilacio-releases/releases/latest" class="btn btn-win">
+            <a id="btn-windows" href="https://github.com/evalvgal/provaCompilacio-releases/releases" class="btn btn-win">
               <span class="btn-title-row">
                 <svg class="win-icon" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M3 5.45L10.94 4.37V11.5H3V5.45ZM3 18.55L10.94 19.63V12.5H3V18.55ZM11.82 19.75L21 21V12.5H11.82V19.75ZM11.82 4.25V11.5H21V3L11.82 4.25Z" fill="currentColor"/>
@@ -55,13 +55,14 @@
                 <span>Descarrega per a Windows</span>
               </span>
               <small id="sub-win">Executable (.exe)</small>
+              <small class="btn-req">Requereix Windows 10 o posterior</small>
             </a>
           </div>
         </div>
 
         <div id="subtab-macos" class="tab-panel">
-          <div class="btn-group">
-            <a id="btn-mac-arm" href="https://github.com/evalvgal/provaCompilacio-releases/releases/latest" class="btn btn-mac-arm">
+          <div class="btn-group">provaCompilacio-releases
+            <a id="btn-mac-arm" href="https://github.com/evalvgal/iaDaina-releases/releases" class="btn btn-mac-arm">
               <span class="btn-title-row">
                 <svg class="apple-icon" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z" fill="currentColor"/>
@@ -69,20 +70,22 @@
                 <span>macOS — Apple Silicon</span>
               </span>
               <small id="sub-mac-arm">Xips M1, M2, M3, M4 (.zip)</small>
+              <small class="btn-req">Requereix macOS 11 Big Sur o poprovaCompilacio-releases
             </a>
-            <a id="btn-mac-intel" href="https://github.com/evalvgal/provaCompilacio-releases/releases/latest" class="btn btn-mac-intel">
+            <a id="btn-mac-intel" href="https://github.com/evalvgal/iaDaina-releases/releases" class="btn btn-mac-intel">
               <span>💻 macOS — Intel</span>
               <small id="sub-mac-intel">Processadors Intel (.zip)</small>
+              <small class="btn-req">Requereix macOS 10.15 Catalina o posterior</small>
             </a>
           </div>
         </div>
       </div>
     </div>
 
-    <!-- PESTANYA DESCÀRREGA: MANUAL PDF -->
+    <!-- PESTANYA DESCÀRREGA: MANUAL PDF -->provaCompilacio-releases
     <div id="tab-pdf" class="tab-panel">
       <div class="btn-group">
-        <a href="https://raw.githubusercontent.com/evalvgal/provaCompilacio-releases/main/Manual/iaDaina-v1.1.0-Alpha.2.pdf" download="iaDaina-v1.1.0-Alpha.2.pdf" class="btn btn-manual">
+        <a href="Manual/iaDaina-v1.1.0-Alpha.2.pdf" download="iaDaina-v1.1.0-Alpha.2.pdf" class="btn btn-manual">
           <span>📘 Descarrega el Manual de l'aplicació</span>
           <small>Document PDF (.pdf)</small>
         </a>
@@ -98,10 +101,10 @@
       <div id="old-releases-filter" class="old-releases-filter"></div>
       <div id="old-releases-list" class="old-releases-list">
         <p class="old-releases-empty">Carregant versions anteriors...</p>
-      </div>
+      </div>provaCompilacio-releases
       <div id="old-releases-pagination" class="old-releases-pagination"></div>
       <div class="old-releases-footer">
-        <a href="https://github.com/evalvgal/provaCompilacio-releases/releases" target="_blank" rel="noopener">Veure totes les versions</a>
+        <a href="https://github.com/evalvgal/iaDaina-releases/releases" target="_blank" rel="noopener">Veure totes les versions</a>
       </div>
     </div>
   </div>
@@ -132,10 +135,10 @@
             <li>Si apareix la finestra blava de <strong>Windows SmartScreen</strong> (<em>"Windows va protegir el vostre PC"</em>):
               <ul>
                 <li>Feu clic a <strong>Més informació</strong> (<em>More info</em>).</li>
-                <li>Si no us dona la opció d'executar <strong>Tanqueu la finestra</strong></li>
+                <li>Si no us dona l'opció d'executar, <strong>tanqueu la finestra</strong>.</li>
               </ul>
             </li>
-            <li>Feu clic amb el botó dret sobre el l'arxiu i seleccioneu l'opció <strong>Executa com a administrador</strong></li>
+            <li>Feu clic amb el botó dret sobre l'arxiu i seleccioneu l'opció <strong>Executa com a administrador</strong>.</li>
           </ol>
         </div>
 
@@ -209,7 +212,7 @@
 
     <!-- PESTANYA 3: DRECERES DE TECLAT -->
     <section id="dreceres" class="tab-panel">
-      <input type="text" id="shortcut-search" class="search-box" placeholder="🔍 Cerca una aplicació o tecla (ex: Sintaxi, F11, Fraccions, Intro)..." />
+      <input type="search" id="shortcut-search" class="search-box" aria-label="Cerca dreceres de teclat" placeholder="🔍 Cerca una aplicació o tecla (ex: Sintaxi, F11, Fraccions, Intro)..." />
 
       <h3 style="margin-bottom: 0.75rem;">Dreceres generals (tota l'aplicació)</h3>
       <div class="table-responsive">
@@ -235,7 +238,7 @@
 
       <h3 style="margin-bottom: 0.75rem;">Dreceres per aplicació</h3>
       <div class="table-responsive">
-        <table class="shortcut-table" id="apps-shortcut-table">
+        <table class="shortcut-table table-stack" id="apps-shortcut-table">
           <thead>
             <tr>
               <th style="width: 20%;">Etapa</th>
@@ -245,29 +248,29 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td>Infantil</td><td>Dibuix animat</td><td><kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Y</kbd></td><td>Desfà o refà l'últim traç.</td></tr>
-            <tr><td>Infantil</td><td>Lectoescriptura</td><td>Lletra / Número</td><td>Escriu l'element a resseguir.</td></tr>
-            <tr><td>Infantil</td><td>Lectoescriptura</td><td><kbd>Retrocés</kbd> / <kbd>Intro</kbd></td><td>Esborra o confirma l'element i inicia l'animació.</td></tr>
+            <tr><td data-label="Etapa">Infantil</td><td data-label="Aplicació">Dibuix animat</td><td data-label="Tecla"><kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Y</kbd></td><td data-label="Funció">Desfà o refà l'últim traç.</td></tr>
+            <tr><td data-label="Etapa">Infantil</td><td data-label="Aplicació">Lectoescriptura</td><td data-label="Tecla">Lletra / Número</td><td data-label="Funció">Escriu l'element a resseguir.</td></tr>
+            <tr><td data-label="Etapa">Infantil</td><td data-label="Aplicació">Lectoescriptura</td><td data-label="Tecla"><kbd>Retrocés</kbd> / <kbd>Intro</kbd></td><td data-label="Funció">Esborra o confirma l'element i inicia l'animació.</td></tr>
 
-            <tr><td>Primària</td><td>Diacrítics i Accentuació</td><td><kbd>←</kbd> / <kbd>→</kbd></td><td>Norma anterior / següent.</td></tr>
-            <tr><td>Primària</td><td>Diftongs i hiats</td><td>Text / <kbd>Retrocés</kbd></td><td>Escriu o esborra la separació en síl·labes.</td></tr>
-            <tr><td>Primària</td><td>Diftongs i hiats</td><td><kbd>Intro</kbd></td><td>Valida la resposta; un cop corregida, carrega un exercici nou.</td></tr>
-            <tr><td>Primària</td><td>Regla DUC</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd></td><td>Avança al pas següent.</td></tr>
-            <tr><td>Primària</td><td>Regla DUC</td><td><kbd>→</kbd> / <kbd>N</kbd></td><td>Genera un nombre nou.</td></tr>
-            <tr><td>Primària</td><td>Concepte UDC</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd></td><td>Avança al pas següent o al nombre nou.</td></tr>
-            <tr><td>Primària</td><td>Descomposició, MCM/MCD, Fraccions i Nombres</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd></td><td>Avança al pas següent de l'operació.</td></tr>
-            <tr><td>Primària</td><td>Descomposició, MCM/MCD, Fraccions i Nombres</td><td><kbd>N</kbd></td><td>Genera un exercici nou.</td></tr>
+            <tr><td data-label="Etapa">Primària</td><td data-label="Aplicació">Diacrítics i Accentuació</td><td data-label="Tecla"><kbd>←</kbd> / <kbd>→</kbd></td><td data-label="Funció">Norma anterior / següent.</td></tr>
+            <tr><td data-label="Etapa">Primària</td><td data-label="Aplicació">Diftongs i hiats</td><td data-label="Tecla">Text / <kbd>Retrocés</kbd></td><td data-label="Funció">Escriu o esborra la separació en síl·labes.</td></tr>
+            <tr><td data-label="Etapa">Primària</td><td data-label="Aplicació">Diftongs i hiats</td><td data-label="Tecla"><kbd>Intro</kbd></td><td data-label="Funció">Valida la resposta; un cop corregida, carrega un exercici nou.</td></tr>
+            <tr><td data-label="Etapa">Primària</td><td data-label="Aplicació">Regla DUC</td><td data-label="Tecla"><kbd>Espai</kbd> / <kbd>Intro</kbd></td><td data-label="Funció">Avança al pas següent.</td></tr>
+            <tr><td data-label="Etapa">Primària</td><td data-label="Aplicació">Regla DUC</td><td data-label="Tecla"><kbd>→</kbd> / <kbd>N</kbd></td><td data-label="Funció">Genera un nombre nou.</td></tr>
+            <tr><td data-label="Etapa">Primària</td><td data-label="Aplicació">Concepte UDC</td><td data-label="Tecla"><kbd>Espai</kbd> / <kbd>Intro</kbd></td><td data-label="Funció">Avança al pas següent o al nombre nou.</td></tr>
+            <tr><td data-label="Etapa">Primària</td><td data-label="Aplicació">Descomposició, MCM/MCD, Fraccions i Nombres</td><td data-label="Tecla"><kbd>Espai</kbd> / <kbd>Intro</kbd></td><td data-label="Funció">Avança al pas següent de l'operació.</td></tr>
+            <tr><td data-label="Etapa">Primària</td><td data-label="Aplicació">Descomposició, MCM/MCD, Fraccions i Nombres</td><td data-label="Tecla"><kbd>N</kbd></td><td data-label="Funció">Genera un exercici nou.</td></tr>
 
-            <tr><td>ESO</td><td>Sintaxi (menú)</td><td><kbd>1</kbd> / <kbd>2</kbd></td><td>Inicia el nivell fàcil / difícil.</td></tr>
-            <tr><td>ESO</td><td>Sintaxi (exercici)</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd> / <kbd>Retrocés</kbd></td><td>Pas següent / Frase nova / Torna al menú.</td></tr>
-            <tr><td>ESO</td><td>Equacions</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd></td><td>Pas següent / Equació nova.</td></tr>
-            <tr><td>ESO</td><td>Polinomis (menú)</td><td><kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd> / <kbd>4</kbd></td><td>Suma / Resta / Multiplicació / Divisió.</td></tr>
-            <tr><td>ESO</td><td>Polinomis (exercici)</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd> / <kbd>Retrocés</kbd></td><td>Pas següent / Exercici nou / Torna al menú.</td></tr>
-            <tr><td>ESO</td><td>Sistemes</td><td><kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd></td><td>Substitució / Igualació / Reducció.</td></tr>
-            <tr><td>ESO</td><td>Sistemes</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd></td><td>Pas següent / Sistema nou.</td></tr>
+            <tr><td data-label="Etapa">ESO</td><td data-label="Aplicació">Sintaxi (menú)</td><td data-label="Tecla"><kbd>1</kbd> / <kbd>2</kbd></td><td data-label="Funció">Inicia el nivell fàcil / difícil.</td></tr>
+            <tr><td data-label="Etapa">ESO</td><td data-label="Aplicació">Sintaxi (exercici)</td><td data-label="Tecla"><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd> / <kbd>Retrocés</kbd></td><td data-label="Funció">Pas següent / Frase nova / Torna al menú.</td></tr>
+            <tr><td data-label="Etapa">ESO</td><td data-label="Aplicació">Equacions</td><td data-label="Tecla"><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd></td><td data-label="Funció">Pas següent / Equació nova.</td></tr>
+            <tr><td data-label="Etapa">ESO</td><td data-label="Aplicació">Polinomis (menú)</td><td data-label="Tecla"><kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd> / <kbd>4</kbd></td><td data-label="Funció">Suma / Resta / Multiplicació / Divisió.</td></tr>
+            <tr><td data-label="Etapa">ESO</td><td data-label="Aplicació">Polinomis (exercici)</td><td data-label="Tecla"><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd> / <kbd>Retrocés</kbd></td><td data-label="Funció">Pas següent / Exercici nou / Torna al menú.</td></tr>
+            <tr><td data-label="Etapa">ESO</td><td data-label="Aplicació">Sistemes</td><td data-label="Tecla"><kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd></td><td data-label="Funció">Substitució / Igualació / Reducció.</td></tr>
+            <tr><td data-label="Etapa">ESO</td><td data-label="Aplicació">Sistemes</td><td data-label="Tecla"><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd></td><td data-label="Funció">Pas següent / Sistema nou.</td></tr>
 
-            <tr><td>Batxillerat</td><td>Derivades i Integrals (menú)</td><td><kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd></td><td>Inicia el nivell fàcil / intermig / difícil.</td></tr>
-            <tr><td>Batxillerat</td><td>Derivades i Integrals (exercici)</td><td><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd> / <kbd>Retrocés</kbd></td><td>Pas següent / Exercici nou / Torna al menú.</td></tr>
+            <tr><td data-label="Etapa">Batxillerat</td><td data-label="Aplicació">Derivades i Integrals (menú)</td><td data-label="Tecla"><kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd></td><td data-label="Funció">Inicia el nivell fàcil / intermig / difícil.</td></tr>
+            <tr><td data-label="Etapa">Batxillerat</td><td data-label="Aplicació">Derivades i Integrals (exercici)</td><td data-label="Tecla"><kbd>Espai</kbd> / <kbd>Intro</kbd> / <kbd>N</kbd> / <kbd>Retrocés</kbd></td><td data-label="Funció">Pas següent / Exercici nou / Torna al menú.</td></tr>
           </tbody>
         </table>
       </div>
@@ -280,8 +283,8 @@
 </main>
 
 <footer>
-  <p><strong>iaDaina (Entorn de Proves)</strong> — Desenvolupat per <a href="https://github.com/evalvgal" target="_blank" rel="noopener">evalvgal</a>.</p>
-  <p style="margin-top: 0.35rem;">Repositori de proves: <a href="https://github.com/evalvgal/provaCompilacio" target="_blank" rel="noopener">evalvgal/provaCompilacio</a>.</p>
+  <p><strong>iaDaina</strong> — Projecte educatiu obert desenvolupat per <a href="https://www.linkedin.com/in/eva-valverde-galcerán-48791160/" target="_blank" rel="noopener">Eva Valverde Galceran</a>.</p>
+  <p style="margin-top: 0.35rem;">Vols proposar millores o informar d'un error? Envia un mail a <a href="mailto:evalovemates@gmail.com">evalovemates@gmail.com</a>.</p>
 </footer>
 
 <script src="scripts/script.js"></script>
